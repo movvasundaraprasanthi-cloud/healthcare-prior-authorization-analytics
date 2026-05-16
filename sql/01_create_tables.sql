@@ -1,0 +1,5 @@
+-- Logical table inventory for Healthcare Prior Authorization Analytics
+    -- Source table: prior_authorization_requests
+-- Source table: providers
+-- Source table: payer_products
+    -- In a warehouse, define typed source tables here and load CSV extracts from data/raw.

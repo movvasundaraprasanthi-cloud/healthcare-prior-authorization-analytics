@@ -1,0 +1,1001 @@
+authorization_id,provider_id,product_id,service_category,request_month,urgent_flag,status,denial_reason,turnaround_hours,sla_hours,provider_group,state,specialty,network_status,payer,line_of_business,sla_met_flag,denied_flag
+AUTH0000000,PRV00189,HMO,Behavioral,2025-10,False,Denied,Missing clinical documentation,47.2,168,NorthStar,TX,Orthopedics,Out of Network,Aetna Health,Commercial,True,True
+AUTH0000001,PRV00127,MA,Surgery,2025-04,False,Approved,,18.4,168,Summit,OH,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000002,PRV00040,HMO,Surgery,2025-08,False,Approved,,51.5,168,Unity,NY,Cardiology,In Network,Aetna Health,Commercial,True,False
+AUTH0000003,PRV00181,PPO,Specialty Rx,2025-06,False,Pending,,50.1,168,Unity,CA,Imaging,Out of Network,CVS Health Plan,Commercial,True,False
+AUTH0000004,PRV00123,HMO,Surgery,2025-08,False,Approved,,27.3,168,CareFirst,NY,Imaging,In Network,Aetna Health,Commercial,True,False
+AUTH0000005,PRV00121,PPO,DME,2025-05,False,Approved,,50.8,168,NorthStar,NY,Orthopedics,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000006,PRV00203,HMO,Specialty Rx,2026-03,False,Approved,,33.4,168,Summit,FL,Behavioral Health,In Network,Aetna Health,Commercial,True,False
+AUTH0000007,PRV00097,MEDICAID,Behavioral,2026-01,False,Pending,,56.8,168,NorthStar,TX,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000008,PRV00010,MEDICAID,Imaging,2025-07,True,Denied,Out-of-network provider,37.3,72,Unity,TX,Imaging,In Network,StateCare,Medicaid,True,True
+AUTH0000009,PRV00194,MA,DME,2025-09,True,Approved,,45.5,72,Unity,CA,Behavioral Health,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000010,PRV00049,MEDICAID,DME,2025-09,False,Approved,,35.0,168,CareFirst,OH,Orthopedics,In Network,StateCare,Medicaid,True,False
+AUTH0000011,PRV00122,PPO,Imaging,2026-04,False,Approved,,46.2,168,Unity,TX,Oncology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000012,PRV00103,MEDICAID,Imaging,2025-12,False,Approved,,45.6,168,CareFirst,CA,Imaging,In Network,StateCare,Medicaid,True,False
+AUTH0000013,PRV00217,PPO,Imaging,2025-11,False,Approved,,20.8,168,NorthStar,FL,Cardiology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000014,PRV00005,HMO,DME,2026-02,False,Approved,,3.3,168,CareFirst,CA,Behavioral Health,In Network,Aetna Health,Commercial,True,False
+AUTH0000015,PRV00057,MA,Surgery,2025-03,False,Approved,,10.6,168,CareFirst,TX,Behavioral Health,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000016,PRV00091,PPO,Surgery,2025-02,False,Denied,Duplicate request,30.9,168,CareFirst,TX,Behavioral Health,In Network,CVS Health Plan,Commercial,True,True
+AUTH0000017,PRV00143,PPO,Specialty Rx,2025-04,False,Approved,,33.6,168,CareFirst,FL,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000018,PRV00052,HMO,Surgery,2025-01,False,Approved,,39.5,168,Summit,TX,Orthopedics,Pending,Aetna Health,Commercial,True,False
+AUTH0000019,PRV00152,MA,DME,2025-05,False,Approved,,14.4,168,CareFirst,FL,Cardiology,Pending,SilverCare,Medicare Advantage,True,False
+AUTH0000020,PRV00042,HMO,Surgery,2025-04,False,Approved,,6.6,168,Summit,FL,Behavioral Health,In Network,Aetna Health,Commercial,True,False
+AUTH0000021,PRV00217,MEDICAID,Surgery,2025-10,False,Approved,,55.6,168,NorthStar,FL,Cardiology,In Network,StateCare,Medicaid,True,False
+AUTH0000022,PRV00224,HMO,DME,2025-10,False,Approved,,41.9,168,NorthStar,OH,Cardiology,In Network,Aetna Health,Commercial,True,False
+AUTH0000023,PRV00022,HMO,Surgery,2026-03,False,Approved,,43.3,168,NorthStar,OH,Cardiology,In Network,Aetna Health,Commercial,True,False
+AUTH0000024,PRV00146,MA,Behavioral,2025-07,False,Approved,,11.2,168,NorthStar,NY,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000025,PRV00193,MA,Specialty Rx,2025-11,False,Denied,Medical necessity,26.1,168,NorthStar,CA,Behavioral Health,Out of Network,SilverCare,Medicare Advantage,True,True
+AUTH0000026,PRV00084,MA,Imaging,2025-10,False,Approved,,40.1,168,Summit,TX,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000027,PRV00164,MEDICAID,Imaging,2026-03,False,Approved,,84.9,168,Summit,TX,Imaging,In Network,StateCare,Medicaid,True,False
+AUTH0000028,PRV00192,HMO,Surgery,2026-01,False,Denied,Medical necessity,24.5,168,Summit,CA,Behavioral Health,In Network,Aetna Health,Commercial,True,True
+AUTH0000029,PRV00206,MA,Surgery,2025-04,False,Approved,,99.6,168,Summit,OH,Cardiology,Pending,SilverCare,Medicare Advantage,True,False
+AUTH0000030,PRV00139,PPO,DME,2025-07,False,Approved,,3.3,168,CareFirst,CA,Cardiology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000031,PRV00146,PPO,Imaging,2025-05,False,Approved,,24.4,168,NorthStar,NY,Oncology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000032,PRV00034,HMO,Surgery,2025-06,False,Withdrawn,,11.2,168,CareFirst,OH,Cardiology,In Network,Aetna Health,Commercial,True,False
+AUTH0000033,PRV00108,PPO,DME,2025-10,False,Withdrawn,,100.7,168,Unity,TX,Cardiology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000034,PRV00173,MEDICAID,Specialty Rx,2025-01,False,Denied,Medical necessity,50.7,168,CareFirst,TX,Imaging,Pending,StateCare,Medicaid,True,True
+AUTH0000035,PRV00191,MA,Imaging,2025-03,False,Approved,,81.8,168,NorthStar,CA,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000036,PRV00083,PPO,Imaging,2026-03,False,Denied,Missing clinical documentation,51.6,168,CareFirst,FL,Cardiology,In Network,CVS Health Plan,Commercial,True,True
+AUTH0000037,PRV00068,MEDICAID,Surgery,2025-11,False,Approved,,12.1,168,Summit,NY,Cardiology,Pending,StateCare,Medicaid,True,False
+AUTH0000038,PRV00171,MEDICAID,Imaging,2025-12,False,Pending,,27.9,168,NorthStar,NY,Orthopedics,Pending,StateCare,Medicaid,True,False
+AUTH0000039,PRV00013,MEDICAID,Specialty Rx,2026-03,False,Approved,,81.5,168,Unity,NY,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000040,PRV00051,MA,Specialty Rx,2025-12,False,Approved,,10.3,168,CareFirst,CA,Imaging,Out of Network,SilverCare,Medicare Advantage,True,False
+AUTH0000041,PRV00179,MA,Specialty Rx,2026-02,False,Withdrawn,,42.2,168,Unity,OH,Behavioral Health,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000042,PRV00161,MEDICAID,Imaging,2025-02,False,Denied,Benefit exclusion,91.0,168,CareFirst,NY,Behavioral Health,Pending,StateCare,Medicaid,True,True
+AUTH0000043,PRV00194,MA,Specialty Rx,2025-12,True,Approved,,48.8,72,Unity,CA,Behavioral Health,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000044,PRV00185,MA,DME,2026-03,True,Approved,,110.7,72,Unity,CA,Imaging,In Network,SilverCare,Medicare Advantage,False,False
+AUTH0000045,PRV00198,MEDICAID,DME,2025-12,False,Approved,,21.8,168,Unity,NY,Behavioral Health,In Network,StateCare,Medicaid,True,False
+AUTH0000046,PRV00077,MEDICAID,Specialty Rx,2025-07,False,Approved,,30.0,168,Unity,TX,Imaging,In Network,StateCare,Medicaid,True,False
+AUTH0000047,PRV00107,HMO,Surgery,2025-08,False,Approved,,94.9,168,CareFirst,OH,Oncology,In Network,Aetna Health,Commercial,True,False
+AUTH0000048,PRV00145,HMO,DME,2026-02,True,Approved,,15.8,72,Unity,FL,Oncology,In Network,Aetna Health,Commercial,True,False
+AUTH0000049,PRV00175,MA,Specialty Rx,2025-01,False,Approved,,56.4,168,NorthStar,CA,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000050,PRV00090,HMO,Specialty Rx,2025-05,False,Denied,Benefit exclusion,37.7,168,NorthStar,TX,Behavioral Health,Pending,Aetna Health,Commercial,True,True
+AUTH0000051,PRV00171,MEDICAID,Behavioral,2026-01,False,Approved,,55.3,168,NorthStar,NY,Orthopedics,Pending,StateCare,Medicaid,True,False
+AUTH0000052,PRV00043,MA,DME,2026-04,False,Approved,,21.4,168,CareFirst,FL,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000053,PRV00069,PPO,Surgery,2025-08,True,Approved,,17.7,72,CareFirst,NY,Oncology,Pending,CVS Health Plan,Commercial,True,False
+AUTH0000054,PRV00160,MA,DME,2025-04,False,Denied,Missing clinical documentation,14.5,168,Unity,OH,Imaging,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000055,PRV00183,MEDICAID,Imaging,2025-08,False,Denied,Benefit exclusion,15.1,168,Summit,FL,Behavioral Health,In Network,StateCare,Medicaid,True,True
+AUTH0000056,PRV00018,PPO,Imaging,2025-06,False,Approved,,24.2,168,Summit,CA,Imaging,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000057,PRV00231,PPO,Surgery,2025-08,False,Approved,,34.1,168,Summit,CA,Orthopedics,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000058,PRV00189,MEDICAID,Surgery,2026-01,True,Approved,,37.9,72,NorthStar,TX,Orthopedics,Out of Network,StateCare,Medicaid,True,False
+AUTH0000059,PRV00084,PPO,Behavioral,2025-09,False,Approved,,12.8,168,Summit,TX,Oncology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000060,PRV00156,MA,Behavioral,2025-06,False,Denied,Benefit exclusion,27.9,168,CareFirst,OH,Oncology,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000061,PRV00065,PPO,Surgery,2025-11,False,Pending,,18.2,168,Unity,FL,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000062,PRV00027,HMO,Imaging,2025-12,False,Approved,,61.0,168,Unity,OH,Behavioral Health,Pending,Aetna Health,Commercial,True,False
+AUTH0000063,PRV00140,MEDICAID,Imaging,2025-08,False,Approved,,32.4,168,CareFirst,FL,Imaging,Pending,StateCare,Medicaid,True,False
+AUTH0000064,PRV00214,PPO,Surgery,2025-11,False,Approved,,36.1,168,NorthStar,TX,Oncology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000065,PRV00210,MA,DME,2025-08,False,Withdrawn,,46.0,168,CareFirst,FL,Orthopedics,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000066,PRV00019,HMO,DME,2026-04,False,Approved,,21.9,168,CareFirst,FL,Imaging,In Network,Aetna Health,Commercial,True,False
+AUTH0000067,PRV00145,MA,Surgery,2025-09,False,Approved,,30.8,168,Unity,FL,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000068,PRV00017,MEDICAID,Surgery,2025-10,False,Approved,,15.1,168,NorthStar,FL,Cardiology,In Network,StateCare,Medicaid,True,False
+AUTH0000069,PRV00232,PPO,Imaging,2025-07,False,Denied,Missing clinical documentation,52.3,168,CareFirst,FL,Orthopedics,Pending,CVS Health Plan,Commercial,True,True
+AUTH0000070,PRV00098,HMO,Imaging,2025-11,True,Approved,,111.8,72,Unity,NY,Orthopedics,In Network,Aetna Health,Commercial,False,False
+AUTH0000071,PRV00221,PPO,DME,2026-01,True,Denied,Benefit exclusion,30.2,72,NorthStar,TX,Cardiology,In Network,CVS Health Plan,Commercial,True,True
+AUTH0000072,PRV00122,MEDICAID,Imaging,2026-04,False,Approved,,64.0,168,Unity,TX,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000073,PRV00170,HMO,DME,2026-02,False,Approved,,5.5,168,Unity,NY,Cardiology,In Network,Aetna Health,Commercial,True,False
+AUTH0000074,PRV00003,HMO,DME,2026-04,False,Denied,Missing clinical documentation,14.5,168,NorthStar,OH,Behavioral Health,Out of Network,Aetna Health,Commercial,True,True
+AUTH0000075,PRV00169,MEDICAID,Behavioral,2025-02,False,Denied,Missing clinical documentation,15.2,168,Summit,NY,Oncology,Pending,StateCare,Medicaid,True,True
+AUTH0000076,PRV00143,HMO,Behavioral,2026-04,False,Denied,Duplicate request,53.8,168,CareFirst,FL,Behavioral Health,In Network,Aetna Health,Commercial,True,True
+AUTH0000077,PRV00042,PPO,Surgery,2025-10,True,Denied,Missing clinical documentation,21.0,72,Summit,FL,Behavioral Health,In Network,CVS Health Plan,Commercial,True,True
+AUTH0000078,PRV00107,PPO,Specialty Rx,2025-03,False,Approved,,41.8,168,CareFirst,OH,Oncology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000079,PRV00081,MEDICAID,Behavioral,2025-03,True,Approved,,11.5,72,NorthStar,FL,Orthopedics,In Network,StateCare,Medicaid,True,False
+AUTH0000080,PRV00007,MA,Behavioral,2026-02,False,Approved,,32.6,168,CareFirst,CA,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000081,PRV00194,PPO,Surgery,2025-03,True,Approved,,44.2,72,Unity,CA,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000082,PRV00162,MEDICAID,Specialty Rx,2025-04,False,Approved,,49.2,168,Summit,NY,Orthopedics,Pending,StateCare,Medicaid,True,False
+AUTH0000083,PRV00096,MA,DME,2025-05,False,Approved,,38.5,168,Summit,FL,Imaging,Pending,SilverCare,Medicare Advantage,True,False
+AUTH0000084,PRV00073,MA,Specialty Rx,2026-01,False,Denied,Missing clinical documentation,19.7,168,NorthStar,NY,Cardiology,Pending,SilverCare,Medicare Advantage,True,True
+AUTH0000085,PRV00054,MEDICAID,Behavioral,2025-07,False,Approved,,52.6,168,CareFirst,NY,Imaging,In Network,StateCare,Medicaid,True,False
+AUTH0000086,PRV00182,MA,Specialty Rx,2025-04,False,Approved,,47.3,168,Summit,CA,Behavioral Health,Out of Network,SilverCare,Medicare Advantage,True,False
+AUTH0000087,PRV00015,HMO,Behavioral,2025-01,False,Approved,,45.9,168,Summit,OH,Cardiology,In Network,Aetna Health,Commercial,True,False
+AUTH0000088,PRV00123,MA,Surgery,2025-04,False,Withdrawn,,27.5,168,CareFirst,NY,Imaging,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000089,PRV00053,MA,DME,2025-04,False,Denied,Benefit exclusion,36.0,168,Summit,TX,Oncology,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000090,PRV00018,HMO,Behavioral,2026-01,False,Approved,,49.3,168,Summit,CA,Imaging,In Network,Aetna Health,Commercial,True,False
+AUTH0000091,PRV00138,HMO,Behavioral,2025-02,False,Approved,,26.0,168,NorthStar,FL,Cardiology,In Network,Aetna Health,Commercial,True,False
+AUTH0000092,PRV00066,MEDICAID,Imaging,2026-03,False,Approved,,26.2,168,NorthStar,CA,Orthopedics,In Network,StateCare,Medicaid,True,False
+AUTH0000093,PRV00221,MEDICAID,Imaging,2025-03,False,Approved,,6.9,168,NorthStar,TX,Cardiology,In Network,StateCare,Medicaid,True,False
+AUTH0000094,PRV00170,MEDICAID,Imaging,2025-06,False,Approved,,24.9,168,Unity,NY,Cardiology,In Network,StateCare,Medicaid,True,False
+AUTH0000095,PRV00093,MEDICAID,Specialty Rx,2025-06,False,Approved,,21.0,168,NorthStar,OH,Orthopedics,In Network,StateCare,Medicaid,True,False
+AUTH0000096,PRV00236,PPO,Imaging,2026-02,False,Approved,,90.5,168,CareFirst,NY,Imaging,Out of Network,CVS Health Plan,Commercial,True,False
+AUTH0000097,PRV00189,PPO,Surgery,2025-09,False,Approved,,30.1,168,NorthStar,TX,Orthopedics,Out of Network,CVS Health Plan,Commercial,True,False
+AUTH0000098,PRV00119,PPO,DME,2025-09,False,Denied,Out-of-network provider,53.1,168,Unity,CA,Orthopedics,Out of Network,CVS Health Plan,Commercial,True,True
+AUTH0000099,PRV00030,PPO,DME,2026-03,False,Denied,Medical necessity,29.6,168,NorthStar,FL,Behavioral Health,Out of Network,CVS Health Plan,Commercial,True,True
+AUTH0000100,PRV00018,HMO,Specialty Rx,2025-06,False,Approved,,24.8,168,Summit,CA,Imaging,In Network,Aetna Health,Commercial,True,False
+AUTH0000101,PRV00197,MA,Specialty Rx,2026-02,False,Approved,,58.3,168,Summit,FL,Behavioral Health,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000102,PRV00112,MA,Imaging,2025-05,True,Denied,Benefit exclusion,47.3,72,Unity,OH,Cardiology,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000103,PRV00222,MEDICAID,DME,2026-04,False,Approved,,90.8,168,NorthStar,TX,Orthopedics,In Network,StateCare,Medicaid,True,False
+AUTH0000104,PRV00115,MA,Behavioral,2025-11,False,Approved,,53.4,168,CareFirst,TX,Cardiology,Out of Network,SilverCare,Medicare Advantage,True,False
+AUTH0000105,PRV00120,MA,Imaging,2026-02,False,Denied,Duplicate request,63.8,168,Unity,FL,Behavioral Health,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000106,PRV00198,PPO,Imaging,2025-08,False,Approved,,21.8,168,Unity,NY,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000107,PRV00109,MEDICAID,DME,2025-01,False,Approved,,16.4,168,CareFirst,OH,Orthopedics,In Network,StateCare,Medicaid,True,False
+AUTH0000108,PRV00124,PPO,Specialty Rx,2025-08,False,Approved,,72.1,168,NorthStar,CA,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000109,PRV00217,MEDICAID,Imaging,2026-03,False,Approved,,10.0,168,NorthStar,FL,Cardiology,In Network,StateCare,Medicaid,True,False
+AUTH0000110,PRV00057,MA,Imaging,2025-02,False,Denied,Out-of-network provider,23.8,168,CareFirst,TX,Behavioral Health,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000111,PRV00054,HMO,Surgery,2025-07,True,Approved,,35.1,72,CareFirst,NY,Imaging,In Network,Aetna Health,Commercial,True,False
+AUTH0000112,PRV00223,MEDICAID,Surgery,2026-04,False,Approved,,48.6,168,CareFirst,CA,Orthopedics,In Network,StateCare,Medicaid,True,False
+AUTH0000113,PRV00220,PPO,Behavioral,2026-03,False,Approved,,26.2,168,Summit,NY,Orthopedics,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000114,PRV00235,HMO,Behavioral,2025-04,False,Approved,,19.3,168,NorthStar,NY,Oncology,In Network,Aetna Health,Commercial,True,False
+AUTH0000115,PRV00220,HMO,Specialty Rx,2026-03,True,Approved,,42.4,72,Summit,NY,Orthopedics,In Network,Aetna Health,Commercial,True,False
+AUTH0000116,PRV00004,MA,DME,2025-05,False,Approved,,30.3,168,CareFirst,NY,Behavioral Health,Pending,SilverCare,Medicare Advantage,True,False
+AUTH0000117,PRV00229,HMO,Surgery,2025-01,False,Approved,,46.1,168,CareFirst,FL,Cardiology,In Network,Aetna Health,Commercial,True,False
+AUTH0000118,PRV00037,MA,DME,2025-02,False,Approved,,51.3,168,CareFirst,CA,Behavioral Health,Out of Network,SilverCare,Medicare Advantage,True,False
+AUTH0000119,PRV00213,HMO,Behavioral,2025-09,False,Approved,,95.3,168,NorthStar,FL,Oncology,In Network,Aetna Health,Commercial,True,False
+AUTH0000120,PRV00165,MA,Imaging,2025-09,False,Denied,Medical necessity,12.3,168,CareFirst,CA,Imaging,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000121,PRV00126,MEDICAID,DME,2026-03,False,Approved,,47.1,168,CareFirst,TX,Orthopedics,In Network,StateCare,Medicaid,True,False
+AUTH0000122,PRV00108,MEDICAID,DME,2026-01,False,Approved,,3.7,168,Unity,TX,Cardiology,In Network,StateCare,Medicaid,True,False
+AUTH0000123,PRV00163,MEDICAID,Imaging,2025-11,False,Approved,,22.5,168,NorthStar,NY,Behavioral Health,In Network,StateCare,Medicaid,True,False
+AUTH0000124,PRV00156,MEDICAID,Imaging,2026-03,False,Denied,Missing clinical documentation,37.7,168,CareFirst,OH,Oncology,In Network,StateCare,Medicaid,True,True
+AUTH0000125,PRV00127,MEDICAID,Specialty Rx,2025-09,False,Approved,,26.2,168,Summit,OH,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000126,PRV00019,HMO,Surgery,2025-05,False,Approved,,14.6,168,CareFirst,FL,Imaging,In Network,Aetna Health,Commercial,True,False
+AUTH0000127,PRV00072,HMO,Behavioral,2025-01,False,Denied,Benefit exclusion,13.7,168,Unity,CA,Cardiology,In Network,Aetna Health,Commercial,True,True
+AUTH0000128,PRV00042,HMO,Surgery,2025-11,False,Approved,,29.1,168,Summit,FL,Behavioral Health,In Network,Aetna Health,Commercial,True,False
+AUTH0000129,PRV00237,PPO,Imaging,2025-12,True,Denied,Out-of-network provider,18.5,72,Summit,CA,Imaging,In Network,CVS Health Plan,Commercial,True,True
+AUTH0000130,PRV00201,HMO,Specialty Rx,2025-05,False,Approved,,54.1,168,Unity,FL,Behavioral Health,In Network,Aetna Health,Commercial,True,False
+AUTH0000131,PRV00005,PPO,Imaging,2025-04,True,Denied,Out-of-network provider,84.2,72,CareFirst,CA,Behavioral Health,In Network,CVS Health Plan,Commercial,False,True
+AUTH0000132,PRV00149,MA,Surgery,2025-10,False,Approved,,15.0,168,Unity,NY,Behavioral Health,Out of Network,SilverCare,Medicare Advantage,True,False
+AUTH0000133,PRV00060,PPO,Behavioral,2026-03,False,Denied,Missing clinical documentation,62.3,168,Unity,TX,Cardiology,In Network,CVS Health Plan,Commercial,True,True
+AUTH0000134,PRV00121,MEDICAID,DME,2025-02,False,Denied,Duplicate request,30.0,168,NorthStar,NY,Orthopedics,In Network,StateCare,Medicaid,True,True
+AUTH0000135,PRV00222,MEDICAID,Behavioral,2025-07,False,Approved,,97.9,168,NorthStar,TX,Orthopedics,In Network,StateCare,Medicaid,True,False
+AUTH0000136,PRV00141,MA,Specialty Rx,2026-04,False,Approved,,95.4,168,NorthStar,TX,Cardiology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000137,PRV00228,MA,Specialty Rx,2025-05,False,Approved,,22.8,168,CareFirst,NY,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000138,PRV00077,HMO,Behavioral,2025-09,False,Denied,Missing clinical documentation,54.6,168,Unity,TX,Imaging,In Network,Aetna Health,Commercial,True,True
+AUTH0000139,PRV00066,MA,Imaging,2026-04,False,Approved,,26.5,168,NorthStar,CA,Orthopedics,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000140,PRV00201,PPO,Behavioral,2025-07,False,Approved,,24.2,168,Unity,FL,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000141,PRV00239,MEDICAID,Imaging,2025-12,False,Withdrawn,,50.8,168,NorthStar,FL,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000142,PRV00157,MA,Behavioral,2025-10,False,Denied,Missing clinical documentation,5.9,168,Summit,CA,Cardiology,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000143,PRV00195,PPO,DME,2025-03,False,Approved,,51.9,168,Unity,OH,Oncology,Out of Network,CVS Health Plan,Commercial,True,False
+AUTH0000144,PRV00096,MEDICAID,Behavioral,2026-02,True,Withdrawn,,6.1,72,Summit,FL,Imaging,Pending,StateCare,Medicaid,True,False
+AUTH0000145,PRV00186,MEDICAID,Specialty Rx,2025-05,True,Approved,,46.6,72,Summit,NY,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000146,PRV00042,MEDICAID,Specialty Rx,2026-02,False,Approved,,79.0,168,Summit,FL,Behavioral Health,In Network,StateCare,Medicaid,True,False
+AUTH0000147,PRV00137,MEDICAID,Imaging,2025-05,False,Approved,,48.5,168,NorthStar,NY,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000148,PRV00178,HMO,Behavioral,2025-10,False,Approved,,12.7,168,NorthStar,CA,Imaging,In Network,Aetna Health,Commercial,True,False
+AUTH0000149,PRV00094,PPO,Specialty Rx,2025-02,False,Withdrawn,,65.0,168,NorthStar,FL,Imaging,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000150,PRV00066,MA,Behavioral,2025-12,True,Denied,Benefit exclusion,74.9,72,NorthStar,CA,Orthopedics,In Network,SilverCare,Medicare Advantage,False,True
+AUTH0000151,PRV00002,MA,Specialty Rx,2025-07,False,Approved,,26.6,168,Summit,OH,Cardiology,Out of Network,SilverCare,Medicare Advantage,True,False
+AUTH0000152,PRV00110,MEDICAID,Specialty Rx,2025-10,False,Approved,,18.6,168,Summit,FL,Behavioral Health,In Network,StateCare,Medicaid,True,False
+AUTH0000153,PRV00087,MEDICAID,Behavioral,2025-04,False,Approved,,4.5,168,NorthStar,NY,Orthopedics,In Network,StateCare,Medicaid,True,False
+AUTH0000154,PRV00158,HMO,Specialty Rx,2026-03,False,Withdrawn,,21.8,168,Summit,OH,Cardiology,In Network,Aetna Health,Commercial,True,False
+AUTH0000155,PRV00089,HMO,Behavioral,2026-01,False,Approved,,9.1,168,Summit,CA,Behavioral Health,In Network,Aetna Health,Commercial,True,False
+AUTH0000156,PRV00171,HMO,Specialty Rx,2025-12,False,Approved,,40.2,168,NorthStar,NY,Orthopedics,Pending,Aetna Health,Commercial,True,False
+AUTH0000157,PRV00019,PPO,Surgery,2025-04,False,Approved,,38.9,168,CareFirst,FL,Imaging,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000158,PRV00237,HMO,Behavioral,2025-09,True,Approved,,24.6,72,Summit,CA,Imaging,In Network,Aetna Health,Commercial,True,False
+AUTH0000159,PRV00020,HMO,DME,2026-04,True,Approved,,22.4,72,Summit,TX,Oncology,In Network,Aetna Health,Commercial,True,False
+AUTH0000160,PRV00085,MA,Surgery,2025-11,True,Approved,,26.5,72,CareFirst,CA,Cardiology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000161,PRV00063,MEDICAID,Behavioral,2025-07,False,Approved,,49.3,168,Unity,CA,Behavioral Health,Out of Network,StateCare,Medicaid,True,False
+AUTH0000162,PRV00191,MEDICAID,DME,2025-02,False,Denied,Out-of-network provider,14.9,168,NorthStar,CA,Oncology,In Network,StateCare,Medicaid,True,True
+AUTH0000163,PRV00118,PPO,Surgery,2025-06,False,Approved,,14.4,168,Summit,OH,Oncology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000164,PRV00180,HMO,Surgery,2025-04,True,Withdrawn,,35.3,72,CareFirst,CA,Oncology,In Network,Aetna Health,Commercial,True,False
+AUTH0000165,PRV00185,PPO,Surgery,2026-04,False,Approved,,12.0,168,Unity,CA,Imaging,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000166,PRV00155,MA,Behavioral,2025-08,False,Approved,,43.2,168,Unity,TX,Oncology,Pending,SilverCare,Medicare Advantage,True,False
+AUTH0000167,PRV00141,HMO,Specialty Rx,2026-02,False,Approved,,37.8,168,NorthStar,TX,Cardiology,In Network,Aetna Health,Commercial,True,False
+AUTH0000168,PRV00122,HMO,Behavioral,2025-02,True,Approved,,103.0,72,Unity,TX,Oncology,In Network,Aetna Health,Commercial,False,False
+AUTH0000169,PRV00129,MEDICAID,Imaging,2025-09,False,Approved,,4.3,168,Unity,CA,Cardiology,In Network,StateCare,Medicaid,True,False
+AUTH0000170,PRV00186,MEDICAID,Specialty Rx,2025-06,False,Approved,,33.6,168,Summit,NY,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000171,PRV00191,PPO,Imaging,2025-06,False,Denied,Benefit exclusion,64.3,168,NorthStar,CA,Oncology,In Network,CVS Health Plan,Commercial,True,True
+AUTH0000172,PRV00109,MEDICAID,Imaging,2025-11,False,Approved,,68.9,168,CareFirst,OH,Orthopedics,In Network,StateCare,Medicaid,True,False
+AUTH0000173,PRV00203,HMO,Surgery,2026-04,False,Approved,,14.5,168,Summit,FL,Behavioral Health,In Network,Aetna Health,Commercial,True,False
+AUTH0000174,PRV00004,PPO,Imaging,2025-11,False,Approved,,29.4,168,CareFirst,NY,Behavioral Health,Pending,CVS Health Plan,Commercial,True,False
+AUTH0000175,PRV00105,PPO,DME,2025-08,False,Approved,,28.0,168,CareFirst,FL,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000176,PRV00164,MEDICAID,Specialty Rx,2025-04,True,Approved,,26.9,72,Summit,TX,Imaging,In Network,StateCare,Medicaid,True,False
+AUTH0000177,PRV00145,PPO,Surgery,2025-11,True,Denied,Benefit exclusion,13.8,72,Unity,FL,Oncology,In Network,CVS Health Plan,Commercial,True,True
+AUTH0000178,PRV00097,HMO,Specialty Rx,2026-01,True,Approved,,35.7,72,NorthStar,TX,Oncology,In Network,Aetna Health,Commercial,True,False
+AUTH0000179,PRV00221,MA,DME,2025-03,False,Denied,Duplicate request,20.0,168,NorthStar,TX,Cardiology,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000180,PRV00015,HMO,Imaging,2025-09,True,Withdrawn,,43.5,72,Summit,OH,Cardiology,In Network,Aetna Health,Commercial,True,False
+AUTH0000181,PRV00019,PPO,Behavioral,2026-02,False,Approved,,60.6,168,CareFirst,FL,Imaging,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000182,PRV00112,MEDICAID,Behavioral,2025-01,False,Approved,,13.9,168,Unity,OH,Cardiology,In Network,StateCare,Medicaid,True,False
+AUTH0000183,PRV00146,PPO,DME,2025-06,False,Denied,Missing clinical documentation,30.1,168,NorthStar,NY,Oncology,In Network,CVS Health Plan,Commercial,True,True
+AUTH0000184,PRV00098,HMO,DME,2026-01,False,Approved,,9.6,168,Unity,NY,Orthopedics,In Network,Aetna Health,Commercial,True,False
+AUTH0000185,PRV00186,HMO,Behavioral,2026-02,False,Approved,,73.7,168,Summit,NY,Oncology,In Network,Aetna Health,Commercial,True,False
+AUTH0000186,PRV00154,MEDICAID,Surgery,2025-11,False,Approved,,46.0,168,Summit,FL,Orthopedics,In Network,StateCare,Medicaid,True,False
+AUTH0000187,PRV00102,HMO,Surgery,2025-04,True,Approved,,51.4,72,Summit,TX,Oncology,Pending,Aetna Health,Commercial,True,False
+AUTH0000188,PRV00068,PPO,Imaging,2025-01,False,Approved,,134.6,168,Summit,NY,Cardiology,Pending,CVS Health Plan,Commercial,True,False
+AUTH0000189,PRV00179,MA,Surgery,2025-03,False,Approved,,53.8,168,Unity,OH,Behavioral Health,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000190,PRV00117,MA,Specialty Rx,2025-10,False,Approved,,82.6,168,Summit,OH,Oncology,Pending,SilverCare,Medicare Advantage,True,False
+AUTH0000191,PRV00201,MA,Imaging,2025-04,False,Approved,,45.6,168,Unity,FL,Behavioral Health,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000192,PRV00049,MA,Behavioral,2026-02,False,Approved,,18.1,168,CareFirst,OH,Orthopedics,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000193,PRV00183,HMO,DME,2026-03,True,Withdrawn,,108.5,72,Summit,FL,Behavioral Health,In Network,Aetna Health,Commercial,False,False
+AUTH0000194,PRV00169,MEDICAID,Imaging,2025-12,False,Approved,,32.7,168,Summit,NY,Oncology,Pending,StateCare,Medicaid,True,False
+AUTH0000195,PRV00128,MA,Behavioral,2025-10,False,Approved,,6.9,168,Summit,NY,Oncology,Out of Network,SilverCare,Medicare Advantage,True,False
+AUTH0000196,PRV00228,MA,Specialty Rx,2025-04,False,Approved,,25.3,168,CareFirst,NY,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000197,PRV00173,MEDICAID,Imaging,2025-09,False,Denied,Benefit exclusion,94.9,168,CareFirst,TX,Imaging,Pending,StateCare,Medicaid,True,True
+AUTH0000198,PRV00222,HMO,Specialty Rx,2026-01,False,Approved,,13.0,168,NorthStar,TX,Orthopedics,In Network,Aetna Health,Commercial,True,False
+AUTH0000199,PRV00170,HMO,Specialty Rx,2025-04,False,Approved,,43.0,168,Unity,NY,Cardiology,In Network,Aetna Health,Commercial,True,False
+AUTH0000200,PRV00069,HMO,Behavioral,2026-02,True,Approved,,54.9,72,CareFirst,NY,Oncology,Pending,Aetna Health,Commercial,True,False
+AUTH0000201,PRV00092,MEDICAID,Surgery,2026-03,True,Approved,,60.6,72,CareFirst,FL,Behavioral Health,In Network,StateCare,Medicaid,True,False
+AUTH0000202,PRV00212,MEDICAID,Surgery,2025-05,False,Approved,,39.9,168,CareFirst,FL,Orthopedics,In Network,StateCare,Medicaid,True,False
+AUTH0000203,PRV00005,HMO,Behavioral,2026-01,False,Approved,,25.4,168,CareFirst,CA,Behavioral Health,In Network,Aetna Health,Commercial,True,False
+AUTH0000204,PRV00219,HMO,DME,2026-02,False,Approved,,96.3,168,CareFirst,OH,Orthopedics,In Network,Aetna Health,Commercial,True,False
+AUTH0000205,PRV00227,MEDICAID,Behavioral,2025-09,False,Approved,,12.0,168,Summit,FL,Oncology,Out of Network,StateCare,Medicaid,True,False
+AUTH0000206,PRV00201,MEDICAID,Specialty Rx,2025-11,True,Denied,Medical necessity,38.2,72,Unity,FL,Behavioral Health,In Network,StateCare,Medicaid,True,True
+AUTH0000207,PRV00112,MA,Behavioral,2025-12,False,Approved,,34.8,168,Unity,OH,Cardiology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000208,PRV00164,MEDICAID,Surgery,2025-04,False,Pending,,20.5,168,Summit,TX,Imaging,In Network,StateCare,Medicaid,True,False
+AUTH0000209,PRV00071,MA,Imaging,2025-02,False,Approved,,79.8,168,Unity,TX,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000210,PRV00043,PPO,Specialty Rx,2025-11,False,Approved,,43.0,168,CareFirst,FL,Oncology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000211,PRV00060,HMO,Surgery,2026-01,False,Denied,Medical necessity,51.1,168,Unity,TX,Cardiology,In Network,Aetna Health,Commercial,True,True
+AUTH0000212,PRV00214,PPO,Behavioral,2025-09,True,Approved,,10.4,72,NorthStar,TX,Oncology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000213,PRV00095,MEDICAID,Specialty Rx,2025-12,True,Approved,,5.4,72,Summit,TX,Behavioral Health,In Network,StateCare,Medicaid,True,False
+AUTH0000214,PRV00171,MEDICAID,Imaging,2025-07,False,Approved,,74.5,168,NorthStar,NY,Orthopedics,Pending,StateCare,Medicaid,True,False
+AUTH0000215,PRV00138,PPO,Behavioral,2025-03,False,Approved,,62.5,168,NorthStar,FL,Cardiology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000216,PRV00237,MEDICAID,Behavioral,2025-10,False,Denied,Missing clinical documentation,85.8,168,Summit,CA,Imaging,In Network,StateCare,Medicaid,True,True
+AUTH0000217,PRV00124,PPO,Surgery,2025-08,False,Approved,,33.2,168,NorthStar,CA,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000218,PRV00106,HMO,Specialty Rx,2025-07,True,Approved,,22.0,72,NorthStar,NY,Imaging,In Network,Aetna Health,Commercial,True,False
+AUTH0000219,PRV00091,MEDICAID,Imaging,2026-04,False,Approved,,70.7,168,CareFirst,TX,Behavioral Health,In Network,StateCare,Medicaid,True,False
+AUTH0000220,PRV00161,MEDICAID,Surgery,2025-03,True,Approved,,29.3,72,CareFirst,NY,Behavioral Health,Pending,StateCare,Medicaid,True,False
+AUTH0000221,PRV00018,PPO,Behavioral,2025-07,False,Approved,,32.1,168,Summit,CA,Imaging,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000222,PRV00231,MA,Behavioral,2025-06,False,Approved,,12.5,168,Summit,CA,Orthopedics,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000223,PRV00235,MEDICAID,Surgery,2026-03,False,Approved,,31.6,168,NorthStar,NY,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000224,PRV00024,HMO,DME,2025-07,False,Denied,Out-of-network provider,9.1,168,CareFirst,FL,Imaging,In Network,Aetna Health,Commercial,True,True
+AUTH0000225,PRV00003,HMO,Behavioral,2025-12,False,Denied,Duplicate request,6.4,168,NorthStar,OH,Behavioral Health,Out of Network,Aetna Health,Commercial,True,True
+AUTH0000226,PRV00211,HMO,DME,2025-11,False,Approved,,56.1,168,Summit,CA,Oncology,Pending,Aetna Health,Commercial,True,False
+AUTH0000227,PRV00220,MEDICAID,DME,2026-01,False,Approved,,18.9,168,Summit,NY,Orthopedics,In Network,StateCare,Medicaid,True,False
+AUTH0000228,PRV00110,HMO,Surgery,2026-01,False,Approved,,134.4,168,Summit,FL,Behavioral Health,In Network,Aetna Health,Commercial,True,False
+AUTH0000229,PRV00007,PPO,Imaging,2026-04,False,Approved,,39.0,168,CareFirst,CA,Oncology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000230,PRV00024,MEDICAID,Surgery,2026-02,False,Withdrawn,,28.1,168,CareFirst,FL,Imaging,In Network,StateCare,Medicaid,True,False
+AUTH0000231,PRV00121,MEDICAID,Surgery,2026-02,False,Approved,,30.6,168,NorthStar,NY,Orthopedics,In Network,StateCare,Medicaid,True,False
+AUTH0000232,PRV00227,MA,Imaging,2026-01,False,Approved,,46.2,168,Summit,FL,Oncology,Out of Network,SilverCare,Medicare Advantage,True,False
+AUTH0000233,PRV00188,HMO,Specialty Rx,2026-01,True,Approved,,21.8,72,NorthStar,NY,Oncology,In Network,Aetna Health,Commercial,True,False
+AUTH0000234,PRV00007,MEDICAID,Behavioral,2026-04,False,Approved,,84.9,168,CareFirst,CA,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000235,PRV00159,MA,Imaging,2025-10,True,Approved,,15.2,72,CareFirst,CA,Cardiology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000236,PRV00194,HMO,DME,2025-02,True,Approved,,9.9,72,Unity,CA,Behavioral Health,In Network,Aetna Health,Commercial,True,False
+AUTH0000237,PRV00169,MEDICAID,Specialty Rx,2026-03,False,Withdrawn,,14.0,168,Summit,NY,Oncology,Pending,StateCare,Medicaid,True,False
+AUTH0000238,PRV00104,PPO,DME,2025-01,True,Approved,,50.0,72,CareFirst,FL,Imaging,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000239,PRV00023,PPO,DME,2025-01,False,Approved,,15.6,168,Unity,NY,Cardiology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000240,PRV00175,HMO,Behavioral,2025-04,False,Approved,,31.8,168,NorthStar,CA,Oncology,In Network,Aetna Health,Commercial,True,False
+AUTH0000241,PRV00207,HMO,Behavioral,2025-05,False,Denied,Out-of-network provider,46.3,168,CareFirst,FL,Orthopedics,In Network,Aetna Health,Commercial,True,True
+AUTH0000242,PRV00131,MEDICAID,Behavioral,2025-08,False,Pending,,109.0,168,Unity,NY,Imaging,In Network,StateCare,Medicaid,True,False
+AUTH0000243,PRV00155,PPO,Behavioral,2025-04,True,Pending,,57.6,72,Unity,TX,Oncology,Pending,CVS Health Plan,Commercial,True,False
+AUTH0000244,PRV00024,PPO,Surgery,2025-03,False,Approved,,45.8,168,CareFirst,FL,Imaging,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000245,PRV00226,MA,DME,2026-01,False,Withdrawn,,24.0,168,Unity,FL,Orthopedics,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000246,PRV00085,PPO,DME,2026-01,False,Approved,,114.9,168,CareFirst,CA,Cardiology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000247,PRV00238,HMO,DME,2025-01,False,Approved,,25.0,168,Unity,CA,Imaging,Pending,Aetna Health,Commercial,True,False
+AUTH0000248,PRV00036,MEDICAID,DME,2025-06,False,Pending,,41.4,168,Summit,OH,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000249,PRV00181,HMO,Imaging,2026-04,True,Approved,,60.4,72,Unity,CA,Imaging,Out of Network,Aetna Health,Commercial,True,False
+AUTH0000250,PRV00180,MA,Imaging,2025-07,False,Approved,,15.5,168,CareFirst,CA,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000251,PRV00193,MA,Surgery,2025-04,False,Approved,,13.7,168,NorthStar,CA,Behavioral Health,Out of Network,SilverCare,Medicare Advantage,True,False
+AUTH0000252,PRV00064,HMO,Specialty Rx,2026-01,False,Approved,,6.7,168,Unity,TX,Oncology,In Network,Aetna Health,Commercial,True,False
+AUTH0000253,PRV00230,MA,Surgery,2025-09,False,Denied,Duplicate request,3.0,168,CareFirst,FL,Imaging,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000254,PRV00098,HMO,DME,2025-09,False,Withdrawn,,18.8,168,Unity,NY,Orthopedics,In Network,Aetna Health,Commercial,True,False
+AUTH0000255,PRV00172,MA,DME,2025-02,False,Approved,,30.9,168,Unity,FL,Imaging,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000256,PRV00019,MA,DME,2025-01,True,Approved,,43.9,72,CareFirst,FL,Imaging,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000257,PRV00146,PPO,Surgery,2025-03,False,Denied,Medical necessity,26.8,168,NorthStar,NY,Oncology,In Network,CVS Health Plan,Commercial,True,True
+AUTH0000258,PRV00061,MA,Imaging,2026-04,False,Approved,,7.3,168,Summit,OH,Cardiology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000259,PRV00126,MA,Imaging,2025-05,False,Approved,,8.8,168,CareFirst,TX,Orthopedics,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000260,PRV00176,PPO,DME,2025-03,False,Approved,,8.3,168,CareFirst,OH,Cardiology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000261,PRV00125,MA,Surgery,2025-12,False,Approved,,24.7,168,CareFirst,OH,Cardiology,Pending,SilverCare,Medicare Advantage,True,False
+AUTH0000262,PRV00016,HMO,Specialty Rx,2025-06,True,Approved,,69.1,72,Unity,CA,Behavioral Health,Pending,Aetna Health,Commercial,True,False
+AUTH0000263,PRV00153,MA,Imaging,2025-01,False,Approved,,22.8,168,Summit,OH,Imaging,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000264,PRV00086,PPO,Behavioral,2025-02,False,Withdrawn,,8.2,168,Summit,FL,Orthopedics,Out of Network,CVS Health Plan,Commercial,True,False
+AUTH0000265,PRV00149,MA,Imaging,2026-01,True,Approved,,9.7,72,Unity,NY,Behavioral Health,Out of Network,SilverCare,Medicare Advantage,True,False
+AUTH0000266,PRV00164,PPO,Specialty Rx,2025-06,False,Approved,,65.8,168,Summit,TX,Imaging,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000267,PRV00000,HMO,Specialty Rx,2025-07,True,Denied,Benefit exclusion,17.8,72,Unity,OH,Orthopedics,In Network,Aetna Health,Commercial,True,True
+AUTH0000268,PRV00066,MEDICAID,Specialty Rx,2025-01,True,Approved,,12.7,72,NorthStar,CA,Orthopedics,In Network,StateCare,Medicaid,True,False
+AUTH0000269,PRV00035,MA,Behavioral,2025-07,False,Approved,,61.2,168,CareFirst,OH,Behavioral Health,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000270,PRV00165,MA,Specialty Rx,2026-01,True,Approved,,24.9,72,CareFirst,CA,Imaging,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000271,PRV00100,HMO,Imaging,2025-07,False,Denied,Benefit exclusion,114.2,168,CareFirst,CA,Imaging,Out of Network,Aetna Health,Commercial,True,True
+AUTH0000272,PRV00023,MA,Imaging,2025-08,False,Approved,,19.1,168,Unity,NY,Cardiology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000273,PRV00069,PPO,Behavioral,2025-01,False,Approved,,33.6,168,CareFirst,NY,Oncology,Pending,CVS Health Plan,Commercial,True,False
+AUTH0000274,PRV00229,HMO,Surgery,2025-10,False,Approved,,9.9,168,CareFirst,FL,Cardiology,In Network,Aetna Health,Commercial,True,False
+AUTH0000275,PRV00161,PPO,Behavioral,2025-08,False,Denied,Out-of-network provider,54.0,168,CareFirst,NY,Behavioral Health,Pending,CVS Health Plan,Commercial,True,True
+AUTH0000276,PRV00094,PPO,Specialty Rx,2025-08,False,Denied,Missing clinical documentation,10.8,168,NorthStar,FL,Imaging,In Network,CVS Health Plan,Commercial,True,True
+AUTH0000277,PRV00237,HMO,Behavioral,2026-03,True,Denied,Benefit exclusion,16.0,72,Summit,CA,Imaging,In Network,Aetna Health,Commercial,True,True
+AUTH0000278,PRV00161,MEDICAID,Behavioral,2025-11,False,Approved,,18.0,168,CareFirst,NY,Behavioral Health,Pending,StateCare,Medicaid,True,False
+AUTH0000279,PRV00063,HMO,DME,2025-11,False,Pending,,11.9,168,Unity,CA,Behavioral Health,Out of Network,Aetna Health,Commercial,True,False
+AUTH0000280,PRV00038,MA,Behavioral,2026-03,False,Approved,,62.6,168,Summit,NY,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000281,PRV00194,HMO,Surgery,2025-09,False,Approved,,52.9,168,Unity,CA,Behavioral Health,In Network,Aetna Health,Commercial,True,False
+AUTH0000282,PRV00074,MEDICAID,Behavioral,2026-03,False,Approved,,44.9,168,NorthStar,CA,Orthopedics,In Network,StateCare,Medicaid,True,False
+AUTH0000283,PRV00089,PPO,DME,2025-10,True,Approved,,30.2,72,Summit,CA,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000284,PRV00060,MEDICAID,Behavioral,2025-02,False,Approved,,34.6,168,Unity,TX,Cardiology,In Network,StateCare,Medicaid,True,False
+AUTH0000285,PRV00173,MA,Behavioral,2025-06,False,Approved,,6.0,168,CareFirst,TX,Imaging,Pending,SilverCare,Medicare Advantage,True,False
+AUTH0000286,PRV00034,HMO,DME,2026-02,False,Approved,,23.8,168,CareFirst,OH,Cardiology,In Network,Aetna Health,Commercial,True,False
+AUTH0000287,PRV00021,PPO,DME,2025-02,False,Approved,,42.0,168,Unity,OH,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000288,PRV00140,MEDICAID,Imaging,2025-01,False,Denied,Medical necessity,34.3,168,CareFirst,FL,Imaging,Pending,StateCare,Medicaid,True,True
+AUTH0000289,PRV00149,MA,Imaging,2025-11,False,Approved,,98.6,168,Unity,NY,Behavioral Health,Out of Network,SilverCare,Medicare Advantage,True,False
+AUTH0000290,PRV00152,PPO,DME,2025-08,False,Denied,Out-of-network provider,14.7,168,CareFirst,FL,Cardiology,Pending,CVS Health Plan,Commercial,True,True
+AUTH0000291,PRV00124,MEDICAID,Surgery,2025-03,False,Approved,,117.7,168,NorthStar,CA,Behavioral Health,In Network,StateCare,Medicaid,True,False
+AUTH0000292,PRV00059,MA,DME,2025-01,False,Denied,Benefit exclusion,17.5,168,CareFirst,CA,Oncology,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000293,PRV00198,HMO,Behavioral,2026-03,False,Pending,,38.8,168,Unity,NY,Behavioral Health,In Network,Aetna Health,Commercial,True,False
+AUTH0000294,PRV00235,PPO,Imaging,2026-02,False,Approved,,68.6,168,NorthStar,NY,Oncology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000295,PRV00028,PPO,Specialty Rx,2026-02,False,Approved,,28.5,168,Summit,TX,Imaging,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000296,PRV00073,MEDICAID,Specialty Rx,2026-02,False,Denied,Missing clinical documentation,34.4,168,NorthStar,NY,Cardiology,Pending,StateCare,Medicaid,True,True
+AUTH0000297,PRV00125,MA,Imaging,2025-02,False,Approved,,29.6,168,CareFirst,OH,Cardiology,Pending,SilverCare,Medicare Advantage,True,False
+AUTH0000298,PRV00100,MEDICAID,Imaging,2025-11,False,Approved,,79.4,168,CareFirst,CA,Imaging,Out of Network,StateCare,Medicaid,True,False
+AUTH0000299,PRV00207,HMO,Surgery,2025-03,False,Approved,,85.2,168,CareFirst,FL,Orthopedics,In Network,Aetna Health,Commercial,True,False
+AUTH0000300,PRV00231,HMO,Imaging,2025-03,False,Pending,,51.2,168,Summit,CA,Orthopedics,In Network,Aetna Health,Commercial,True,False
+AUTH0000301,PRV00166,MA,Imaging,2026-01,False,Denied,Benefit exclusion,46.1,168,Summit,OH,Behavioral Health,Pending,SilverCare,Medicare Advantage,True,True
+AUTH0000302,PRV00095,MA,Surgery,2025-03,False,Denied,Duplicate request,42.7,168,Summit,TX,Behavioral Health,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000303,PRV00038,HMO,Surgery,2026-01,False,Denied,Out-of-network provider,6.1,168,Summit,NY,Oncology,In Network,Aetna Health,Commercial,True,True
+AUTH0000304,PRV00179,HMO,Behavioral,2026-04,False,Approved,,42.0,168,Unity,OH,Behavioral Health,In Network,Aetna Health,Commercial,True,False
+AUTH0000305,PRV00204,MEDICAID,Specialty Rx,2026-04,False,Approved,,62.0,168,Unity,TX,Behavioral Health,In Network,StateCare,Medicaid,True,False
+AUTH0000306,PRV00231,PPO,Behavioral,2026-01,False,Denied,Medical necessity,21.0,168,Summit,CA,Orthopedics,In Network,CVS Health Plan,Commercial,True,True
+AUTH0000307,PRV00055,MEDICAID,Surgery,2026-01,True,Withdrawn,,48.7,72,NorthStar,CA,Cardiology,In Network,StateCare,Medicaid,True,False
+AUTH0000308,PRV00149,MA,DME,2026-04,False,Approved,,33.1,168,Unity,NY,Behavioral Health,Out of Network,SilverCare,Medicare Advantage,True,False
+AUTH0000309,PRV00017,PPO,Specialty Rx,2025-08,False,Approved,,37.9,168,NorthStar,FL,Cardiology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000310,PRV00228,PPO,Behavioral,2025-04,False,Approved,,32.6,168,CareFirst,NY,Oncology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000311,PRV00020,PPO,Surgery,2025-06,False,Denied,Missing clinical documentation,56.8,168,Summit,TX,Oncology,In Network,CVS Health Plan,Commercial,True,True
+AUTH0000312,PRV00189,MEDICAID,DME,2025-04,False,Withdrawn,,72.1,168,NorthStar,TX,Orthopedics,Out of Network,StateCare,Medicaid,True,False
+AUTH0000313,PRV00188,MA,DME,2025-03,False,Pending,,34.2,168,NorthStar,NY,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000314,PRV00110,MEDICAID,DME,2025-05,False,Approved,,66.5,168,Summit,FL,Behavioral Health,In Network,StateCare,Medicaid,True,False
+AUTH0000315,PRV00201,MA,Imaging,2025-05,False,Approved,,68.2,168,Unity,FL,Behavioral Health,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000316,PRV00014,MA,Imaging,2025-12,False,Approved,,48.9,168,NorthStar,CA,Imaging,Pending,SilverCare,Medicare Advantage,True,False
+AUTH0000317,PRV00211,MEDICAID,Specialty Rx,2026-01,False,Approved,,37.5,168,Summit,CA,Oncology,Pending,StateCare,Medicaid,True,False
+AUTH0000318,PRV00086,MA,Specialty Rx,2025-12,False,Denied,Out-of-network provider,25.2,168,Summit,FL,Orthopedics,Out of Network,SilverCare,Medicare Advantage,True,True
+AUTH0000319,PRV00181,MEDICAID,Imaging,2026-04,False,Approved,,86.6,168,Unity,CA,Imaging,Out of Network,StateCare,Medicaid,True,False
+AUTH0000320,PRV00029,PPO,Behavioral,2025-02,True,Approved,,72.6,72,NorthStar,CA,Orthopedics,In Network,CVS Health Plan,Commercial,False,False
+AUTH0000321,PRV00214,MEDICAID,Behavioral,2025-10,False,Pending,,34.6,168,NorthStar,TX,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000322,PRV00036,MEDICAID,Surgery,2026-03,False,Approved,,11.0,168,Summit,OH,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000323,PRV00222,PPO,Imaging,2025-06,False,Approved,,8.1,168,NorthStar,TX,Orthopedics,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000324,PRV00071,MA,Specialty Rx,2025-12,False,Approved,,47.3,168,Unity,TX,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000325,PRV00128,MA,Behavioral,2025-02,False,Approved,,39.6,168,Summit,NY,Oncology,Out of Network,SilverCare,Medicare Advantage,True,False
+AUTH0000326,PRV00165,MEDICAID,Specialty Rx,2026-02,False,Approved,,42.4,168,CareFirst,CA,Imaging,In Network,StateCare,Medicaid,True,False
+AUTH0000327,PRV00151,HMO,Imaging,2026-01,False,Withdrawn,,15.5,168,NorthStar,FL,Cardiology,In Network,Aetna Health,Commercial,True,False
+AUTH0000328,PRV00133,MEDICAID,Surgery,2025-11,False,Approved,,42.1,168,Summit,NY,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000329,PRV00228,MEDICAID,Surgery,2025-02,False,Approved,,66.0,168,CareFirst,NY,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000330,PRV00144,PPO,Imaging,2025-01,False,Denied,Out-of-network provider,10.5,168,Summit,TX,Behavioral Health,In Network,CVS Health Plan,Commercial,True,True
+AUTH0000331,PRV00123,PPO,DME,2025-05,True,Approved,,82.8,72,CareFirst,NY,Imaging,In Network,CVS Health Plan,Commercial,False,False
+AUTH0000332,PRV00017,MEDICAID,DME,2025-05,False,Approved,,36.1,168,NorthStar,FL,Cardiology,In Network,StateCare,Medicaid,True,False
+AUTH0000333,PRV00057,MA,Imaging,2025-05,False,Approved,,60.3,168,CareFirst,TX,Behavioral Health,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000334,PRV00110,MA,Behavioral,2026-03,False,Approved,,34.7,168,Summit,FL,Behavioral Health,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000335,PRV00225,PPO,Imaging,2025-09,False,Approved,,36.1,168,NorthStar,OH,Cardiology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000336,PRV00125,HMO,Surgery,2026-04,True,Approved,,28.8,72,CareFirst,OH,Cardiology,Pending,Aetna Health,Commercial,True,False
+AUTH0000337,PRV00012,MEDICAID,DME,2025-02,False,Withdrawn,,39.7,168,NorthStar,FL,Cardiology,Out of Network,StateCare,Medicaid,True,False
+AUTH0000338,PRV00049,HMO,Surgery,2025-12,False,Approved,,35.6,168,CareFirst,OH,Orthopedics,In Network,Aetna Health,Commercial,True,False
+AUTH0000339,PRV00140,MA,Specialty Rx,2025-04,True,Approved,,22.7,72,CareFirst,FL,Imaging,Pending,SilverCare,Medicare Advantage,True,False
+AUTH0000340,PRV00034,MEDICAID,Surgery,2025-04,False,Approved,,68.0,168,CareFirst,OH,Cardiology,In Network,StateCare,Medicaid,True,False
+AUTH0000341,PRV00223,MA,Imaging,2026-04,False,Pending,,53.8,168,CareFirst,CA,Orthopedics,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000342,PRV00049,MA,Imaging,2026-01,False,Approved,,25.6,168,CareFirst,OH,Orthopedics,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000343,PRV00178,PPO,DME,2026-02,False,Approved,,107.7,168,NorthStar,CA,Imaging,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000344,PRV00180,HMO,Behavioral,2026-01,False,Withdrawn,,60.6,168,CareFirst,CA,Oncology,In Network,Aetna Health,Commercial,True,False
+AUTH0000345,PRV00145,HMO,Imaging,2025-04,False,Approved,,46.7,168,Unity,FL,Oncology,In Network,Aetna Health,Commercial,True,False
+AUTH0000346,PRV00139,PPO,Behavioral,2026-03,False,Approved,,3.1,168,CareFirst,CA,Cardiology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000347,PRV00116,MA,Surgery,2026-02,False,Approved,,46.8,168,Unity,CA,Imaging,Out of Network,SilverCare,Medicare Advantage,True,False
+AUTH0000348,PRV00047,MA,DME,2026-01,False,Denied,Missing clinical documentation,19.8,168,Summit,CA,Orthopedics,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000349,PRV00065,PPO,Imaging,2025-01,False,Approved,,32.1,168,Unity,FL,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000350,PRV00108,PPO,DME,2026-04,False,Approved,,15.8,168,Unity,TX,Cardiology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000351,PRV00135,MA,Surgery,2026-03,False,Approved,,29.4,168,CareFirst,TX,Imaging,Out of Network,SilverCare,Medicare Advantage,True,False
+AUTH0000352,PRV00207,MEDICAID,DME,2025-12,False,Approved,,40.3,168,CareFirst,FL,Orthopedics,In Network,StateCare,Medicaid,True,False
+AUTH0000353,PRV00177,MEDICAID,Behavioral,2025-12,True,Approved,,9.8,72,NorthStar,OH,Behavioral Health,In Network,StateCare,Medicaid,True,False
+AUTH0000354,PRV00236,MA,DME,2025-09,False,Approved,,52.4,168,CareFirst,NY,Imaging,Out of Network,SilverCare,Medicare Advantage,True,False
+AUTH0000355,PRV00134,PPO,Specialty Rx,2025-05,False,Approved,,30.9,168,CareFirst,NY,Oncology,Out of Network,CVS Health Plan,Commercial,True,False
+AUTH0000356,PRV00107,MA,DME,2026-01,True,Approved,,7.8,72,CareFirst,OH,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000357,PRV00183,HMO,Specialty Rx,2025-04,False,Approved,,60.7,168,Summit,FL,Behavioral Health,In Network,Aetna Health,Commercial,True,False
+AUTH0000358,PRV00116,MEDICAID,Behavioral,2025-06,False,Approved,,10.9,168,Unity,CA,Imaging,Out of Network,StateCare,Medicaid,True,False
+AUTH0000359,PRV00232,MA,Specialty Rx,2025-07,False,Approved,,79.0,168,CareFirst,FL,Orthopedics,Pending,SilverCare,Medicare Advantage,True,False
+AUTH0000360,PRV00130,HMO,DME,2025-11,False,Pending,,12.2,168,CareFirst,OH,Imaging,In Network,Aetna Health,Commercial,True,False
+AUTH0000361,PRV00153,PPO,Surgery,2025-06,True,Denied,Benefit exclusion,49.0,72,Summit,OH,Imaging,In Network,CVS Health Plan,Commercial,True,True
+AUTH0000362,PRV00224,PPO,DME,2025-07,True,Withdrawn,,15.8,72,NorthStar,OH,Cardiology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000363,PRV00169,HMO,Surgery,2026-03,False,Approved,,73.2,168,Summit,NY,Oncology,Pending,Aetna Health,Commercial,True,False
+AUTH0000364,PRV00088,MEDICAID,Surgery,2026-04,False,Approved,,35.2,168,CareFirst,CA,Cardiology,In Network,StateCare,Medicaid,True,False
+AUTH0000365,PRV00203,MA,Behavioral,2025-08,False,Approved,,38.6,168,Summit,FL,Behavioral Health,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000366,PRV00222,HMO,Specialty Rx,2025-11,True,Approved,,28.3,72,NorthStar,TX,Orthopedics,In Network,Aetna Health,Commercial,True,False
+AUTH0000367,PRV00132,MEDICAID,DME,2025-07,True,Approved,,25.9,72,CareFirst,FL,Cardiology,Out of Network,StateCare,Medicaid,True,False
+AUTH0000368,PRV00202,HMO,Imaging,2026-01,False,Approved,,24.3,168,CareFirst,NY,Oncology,In Network,Aetna Health,Commercial,True,False
+AUTH0000369,PRV00069,MA,Behavioral,2025-12,False,Approved,,34.8,168,CareFirst,NY,Oncology,Pending,SilverCare,Medicare Advantage,True,False
+AUTH0000370,PRV00116,MA,Surgery,2025-01,False,Approved,,90.3,168,Unity,CA,Imaging,Out of Network,SilverCare,Medicare Advantage,True,False
+AUTH0000371,PRV00190,MEDICAID,DME,2025-06,False,Approved,,52.1,168,Summit,TX,Behavioral Health,Pending,StateCare,Medicaid,True,False
+AUTH0000372,PRV00045,MEDICAID,DME,2025-08,False,Approved,,71.1,168,NorthStar,TX,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000373,PRV00197,MA,Specialty Rx,2025-09,False,Approved,,27.2,168,Summit,FL,Behavioral Health,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000374,PRV00220,PPO,Imaging,2025-03,False,Approved,,72.6,168,Summit,NY,Orthopedics,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000375,PRV00235,MEDICAID,Behavioral,2025-12,False,Withdrawn,,31.5,168,NorthStar,NY,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000376,PRV00036,MEDICAID,Imaging,2025-03,False,Approved,,36.5,168,Summit,OH,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000377,PRV00005,MEDICAID,Specialty Rx,2025-06,True,Approved,,31.4,72,CareFirst,CA,Behavioral Health,In Network,StateCare,Medicaid,True,False
+AUTH0000378,PRV00087,MA,Imaging,2025-03,False,Approved,,17.5,168,NorthStar,NY,Orthopedics,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000379,PRV00121,MA,Behavioral,2025-05,False,Denied,Medical necessity,89.4,168,NorthStar,NY,Orthopedics,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000380,PRV00124,MEDICAID,DME,2025-10,True,Approved,,50.7,72,NorthStar,CA,Behavioral Health,In Network,StateCare,Medicaid,True,False
+AUTH0000381,PRV00014,MA,Specialty Rx,2025-11,False,Withdrawn,,5.9,168,NorthStar,CA,Imaging,Pending,SilverCare,Medicare Advantage,True,False
+AUTH0000382,PRV00159,MA,Behavioral,2026-01,False,Approved,,15.7,168,CareFirst,CA,Cardiology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000383,PRV00119,HMO,Behavioral,2025-08,False,Approved,,51.2,168,Unity,CA,Orthopedics,Out of Network,Aetna Health,Commercial,True,False
+AUTH0000384,PRV00082,MA,Specialty Rx,2025-03,False,Denied,Duplicate request,44.0,168,CareFirst,CA,Behavioral Health,Out of Network,SilverCare,Medicare Advantage,True,True
+AUTH0000385,PRV00114,MA,Specialty Rx,2025-06,False,Approved,,54.2,168,Unity,CA,Imaging,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000386,PRV00135,PPO,Imaging,2026-04,False,Pending,,19.4,168,CareFirst,TX,Imaging,Out of Network,CVS Health Plan,Commercial,True,False
+AUTH0000387,PRV00052,MA,Behavioral,2026-01,False,Denied,Out-of-network provider,15.4,168,Summit,TX,Orthopedics,Pending,SilverCare,Medicare Advantage,True,True
+AUTH0000388,PRV00181,MEDICAID,Surgery,2025-04,False,Withdrawn,,57.1,168,Unity,CA,Imaging,Out of Network,StateCare,Medicaid,True,False
+AUTH0000389,PRV00239,MEDICAID,Behavioral,2025-03,False,Denied,Medical necessity,55.5,168,NorthStar,FL,Oncology,In Network,StateCare,Medicaid,True,True
+AUTH0000390,PRV00085,MEDICAID,DME,2025-11,True,Approved,,62.1,72,CareFirst,CA,Cardiology,In Network,StateCare,Medicaid,True,False
+AUTH0000391,PRV00178,MEDICAID,Surgery,2025-04,False,Approved,,28.7,168,NorthStar,CA,Imaging,In Network,StateCare,Medicaid,True,False
+AUTH0000392,PRV00014,HMO,Behavioral,2025-11,True,Approved,,88.5,72,NorthStar,CA,Imaging,Pending,Aetna Health,Commercial,False,False
+AUTH0000393,PRV00092,MEDICAID,DME,2025-06,False,Approved,,35.2,168,CareFirst,FL,Behavioral Health,In Network,StateCare,Medicaid,True,False
+AUTH0000394,PRV00133,MEDICAID,DME,2025-02,False,Approved,,29.4,168,Summit,NY,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000395,PRV00190,HMO,Imaging,2025-12,False,Withdrawn,,75.7,168,Summit,TX,Behavioral Health,Pending,Aetna Health,Commercial,True,False
+AUTH0000396,PRV00074,MA,DME,2025-11,False,Denied,Medical necessity,26.6,168,NorthStar,CA,Orthopedics,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000397,PRV00059,MA,Specialty Rx,2025-02,False,Approved,,77.8,168,CareFirst,CA,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000398,PRV00207,PPO,Imaging,2026-01,True,Approved,,28.2,72,CareFirst,FL,Orthopedics,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000399,PRV00068,MA,Surgery,2025-05,False,Approved,,39.7,168,Summit,NY,Cardiology,Pending,SilverCare,Medicare Advantage,True,False
+AUTH0000400,PRV00050,HMO,Imaging,2025-08,False,Approved,,25.0,168,Unity,CA,Behavioral Health,In Network,Aetna Health,Commercial,True,False
+AUTH0000401,PRV00186,HMO,Behavioral,2025-09,False,Withdrawn,,46.1,168,Summit,NY,Oncology,In Network,Aetna Health,Commercial,True,False
+AUTH0000402,PRV00021,PPO,Specialty Rx,2025-01,False,Approved,,22.3,168,Unity,OH,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000403,PRV00166,MEDICAID,DME,2025-01,False,Denied,Medical necessity,169.7,168,Summit,OH,Behavioral Health,Pending,StateCare,Medicaid,False,True
+AUTH0000404,PRV00112,PPO,Surgery,2025-06,False,Withdrawn,,7.9,168,Unity,OH,Cardiology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000405,PRV00188,MEDICAID,Imaging,2025-11,False,Denied,Out-of-network provider,17.1,168,NorthStar,NY,Oncology,In Network,StateCare,Medicaid,True,True
+AUTH0000406,PRV00204,MA,Imaging,2025-01,False,Approved,,38.0,168,Unity,TX,Behavioral Health,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000407,PRV00093,PPO,Surgery,2025-07,False,Denied,Out-of-network provider,36.9,168,NorthStar,OH,Orthopedics,In Network,CVS Health Plan,Commercial,True,True
+AUTH0000408,PRV00059,PPO,Imaging,2025-03,False,Approved,,74.6,168,CareFirst,CA,Oncology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000409,PRV00044,HMO,Imaging,2025-12,False,Denied,Missing clinical documentation,52.0,168,CareFirst,TX,Imaging,In Network,Aetna Health,Commercial,True,True
+AUTH0000410,PRV00172,MEDICAID,Specialty Rx,2025-11,False,Approved,,50.5,168,Unity,FL,Imaging,In Network,StateCare,Medicaid,True,False
+AUTH0000411,PRV00104,MEDICAID,Behavioral,2026-01,False,Approved,,104.2,168,CareFirst,FL,Imaging,In Network,StateCare,Medicaid,True,False
+AUTH0000412,PRV00192,MA,Behavioral,2026-02,True,Pending,,12.9,72,Summit,CA,Behavioral Health,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000413,PRV00177,PPO,Specialty Rx,2026-02,True,Approved,,18.8,72,NorthStar,OH,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000414,PRV00239,PPO,Imaging,2025-02,False,Approved,,17.5,168,NorthStar,FL,Oncology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000415,PRV00203,PPO,Behavioral,2025-11,False,Withdrawn,,19.8,168,Summit,FL,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000416,PRV00219,MEDICAID,Surgery,2025-03,False,Approved,,70.8,168,CareFirst,OH,Orthopedics,In Network,StateCare,Medicaid,True,False
+AUTH0000417,PRV00216,HMO,Surgery,2025-06,False,Withdrawn,,16.5,168,CareFirst,TX,Oncology,In Network,Aetna Health,Commercial,True,False
+AUTH0000418,PRV00218,HMO,Imaging,2026-04,True,Approved,,37.9,72,Unity,CA,Orthopedics,In Network,Aetna Health,Commercial,True,False
+AUTH0000419,PRV00238,MEDICAID,DME,2025-07,False,Approved,,9.8,168,Unity,CA,Imaging,Pending,StateCare,Medicaid,True,False
+AUTH0000420,PRV00090,PPO,Surgery,2025-12,False,Approved,,81.6,168,NorthStar,TX,Behavioral Health,Pending,CVS Health Plan,Commercial,True,False
+AUTH0000421,PRV00075,HMO,Behavioral,2026-04,False,Approved,,45.4,168,CareFirst,FL,Cardiology,In Network,Aetna Health,Commercial,True,False
+AUTH0000422,PRV00143,HMO,Surgery,2026-02,False,Pending,,46.3,168,CareFirst,FL,Behavioral Health,In Network,Aetna Health,Commercial,True,False
+AUTH0000423,PRV00201,MA,Specialty Rx,2025-08,False,Approved,,28.3,168,Unity,FL,Behavioral Health,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000424,PRV00043,MA,Specialty Rx,2025-04,False,Approved,,46.2,168,CareFirst,FL,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000425,PRV00239,HMO,Imaging,2026-01,False,Denied,Duplicate request,22.7,168,NorthStar,FL,Oncology,In Network,Aetna Health,Commercial,True,True
+AUTH0000426,PRV00072,MEDICAID,Surgery,2025-08,False,Approved,,34.5,168,Unity,CA,Cardiology,In Network,StateCare,Medicaid,True,False
+AUTH0000427,PRV00067,PPO,Imaging,2025-09,True,Pending,,52.7,72,NorthStar,CA,Orthopedics,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000428,PRV00095,PPO,Imaging,2026-02,False,Approved,,29.1,168,Summit,TX,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000429,PRV00001,MA,Behavioral,2025-11,False,Approved,,21.2,168,Summit,NY,Orthopedics,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000430,PRV00095,PPO,Imaging,2026-02,True,Approved,,22.7,72,Summit,TX,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000431,PRV00034,MEDICAID,Imaging,2025-11,True,Approved,,29.2,72,CareFirst,OH,Cardiology,In Network,StateCare,Medicaid,True,False
+AUTH0000432,PRV00192,HMO,DME,2025-08,False,Approved,,35.8,168,Summit,CA,Behavioral Health,In Network,Aetna Health,Commercial,True,False
+AUTH0000433,PRV00186,PPO,Imaging,2025-07,False,Denied,Medical necessity,11.1,168,Summit,NY,Oncology,In Network,CVS Health Plan,Commercial,True,True
+AUTH0000434,PRV00151,MEDICAID,Behavioral,2025-05,False,Denied,Duplicate request,8.8,168,NorthStar,FL,Cardiology,In Network,StateCare,Medicaid,True,True
+AUTH0000435,PRV00192,PPO,Imaging,2025-06,False,Approved,,60.5,168,Summit,CA,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000436,PRV00039,MA,Imaging,2025-04,True,Denied,Benefit exclusion,24.2,72,Summit,NY,Oncology,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000437,PRV00062,PPO,Behavioral,2025-12,False,Approved,,12.2,168,Unity,CA,Cardiology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000438,PRV00211,MA,DME,2025-09,True,Pending,,27.1,72,Summit,CA,Oncology,Pending,SilverCare,Medicare Advantage,True,False
+AUTH0000439,PRV00225,MA,Specialty Rx,2025-02,True,Withdrawn,,63.3,72,NorthStar,OH,Cardiology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000440,PRV00064,HMO,Surgery,2025-09,False,Approved,,8.0,168,Unity,TX,Oncology,In Network,Aetna Health,Commercial,True,False
+AUTH0000441,PRV00056,MA,Imaging,2026-02,False,Denied,Out-of-network provider,90.7,168,CareFirst,NY,Behavioral Health,Out of Network,SilverCare,Medicare Advantage,True,True
+AUTH0000442,PRV00027,MA,Behavioral,2025-04,True,Approved,,47.0,72,Unity,OH,Behavioral Health,Pending,SilverCare,Medicare Advantage,True,False
+AUTH0000443,PRV00174,MA,Imaging,2025-02,True,Denied,Out-of-network provider,38.3,72,NorthStar,FL,Orthopedics,Out of Network,SilverCare,Medicare Advantage,True,True
+AUTH0000444,PRV00158,MEDICAID,DME,2026-04,False,Denied,Medical necessity,41.2,168,Summit,OH,Cardiology,In Network,StateCare,Medicaid,True,True
+AUTH0000445,PRV00044,HMO,Behavioral,2025-09,False,Approved,,86.1,168,CareFirst,TX,Imaging,In Network,Aetna Health,Commercial,True,False
+AUTH0000446,PRV00147,PPO,Imaging,2025-11,False,Approved,,113.2,168,Unity,FL,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000447,PRV00181,MA,DME,2025-11,False,Approved,,24.8,168,Unity,CA,Imaging,Out of Network,SilverCare,Medicare Advantage,True,False
+AUTH0000448,PRV00071,HMO,Behavioral,2025-02,False,Approved,,23.1,168,Unity,TX,Oncology,In Network,Aetna Health,Commercial,True,False
+AUTH0000449,PRV00012,HMO,Surgery,2025-05,False,Withdrawn,,28.0,168,NorthStar,FL,Cardiology,Out of Network,Aetna Health,Commercial,True,False
+AUTH0000450,PRV00052,PPO,Imaging,2025-10,False,Withdrawn,,41.0,168,Summit,TX,Orthopedics,Pending,CVS Health Plan,Commercial,True,False
+AUTH0000451,PRV00141,HMO,Specialty Rx,2025-06,False,Denied,Out-of-network provider,38.4,168,NorthStar,TX,Cardiology,In Network,Aetna Health,Commercial,True,True
+AUTH0000452,PRV00124,MEDICAID,DME,2025-10,True,Approved,,26.2,72,NorthStar,CA,Behavioral Health,In Network,StateCare,Medicaid,True,False
+AUTH0000453,PRV00083,HMO,Imaging,2025-09,False,Approved,,21.5,168,CareFirst,FL,Cardiology,In Network,Aetna Health,Commercial,True,False
+AUTH0000454,PRV00133,PPO,DME,2025-05,True,Approved,,52.8,72,Summit,NY,Oncology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000455,PRV00158,HMO,Specialty Rx,2025-06,False,Approved,,18.6,168,Summit,OH,Cardiology,In Network,Aetna Health,Commercial,True,False
+AUTH0000456,PRV00228,HMO,Surgery,2025-09,False,Pending,,11.7,168,CareFirst,NY,Oncology,In Network,Aetna Health,Commercial,True,False
+AUTH0000457,PRV00212,PPO,Behavioral,2025-09,False,Denied,Duplicate request,15.3,168,CareFirst,FL,Orthopedics,In Network,CVS Health Plan,Commercial,True,True
+AUTH0000458,PRV00163,PPO,Imaging,2025-02,False,Approved,,36.0,168,NorthStar,NY,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000459,PRV00077,PPO,Imaging,2025-03,False,Denied,Out-of-network provider,8.5,168,Unity,TX,Imaging,In Network,CVS Health Plan,Commercial,True,True
+AUTH0000460,PRV00095,HMO,DME,2025-01,False,Denied,Benefit exclusion,43.4,168,Summit,TX,Behavioral Health,In Network,Aetna Health,Commercial,True,True
+AUTH0000461,PRV00228,HMO,Specialty Rx,2025-01,False,Denied,Medical necessity,108.8,168,CareFirst,NY,Oncology,In Network,Aetna Health,Commercial,True,True
+AUTH0000462,PRV00079,MA,Specialty Rx,2026-01,False,Approved,,61.1,168,CareFirst,NY,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000463,PRV00108,MEDICAID,Surgery,2025-07,True,Withdrawn,,21.4,72,Unity,TX,Cardiology,In Network,StateCare,Medicaid,True,False
+AUTH0000464,PRV00237,MEDICAID,Imaging,2025-12,True,Approved,,88.1,72,Summit,CA,Imaging,In Network,StateCare,Medicaid,False,False
+AUTH0000465,PRV00095,MEDICAID,Surgery,2026-04,False,Approved,,32.1,168,Summit,TX,Behavioral Health,In Network,StateCare,Medicaid,True,False
+AUTH0000466,PRV00189,MA,Imaging,2025-02,True,Denied,Duplicate request,16.0,72,NorthStar,TX,Orthopedics,Out of Network,SilverCare,Medicare Advantage,True,True
+AUTH0000467,PRV00049,MA,Specialty Rx,2025-06,False,Approved,,27.5,168,CareFirst,OH,Orthopedics,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000468,PRV00095,MEDICAID,Specialty Rx,2025-11,True,Withdrawn,,63.1,72,Summit,TX,Behavioral Health,In Network,StateCare,Medicaid,True,False
+AUTH0000469,PRV00013,HMO,Surgery,2025-04,False,Approved,,15.2,168,Unity,NY,Oncology,In Network,Aetna Health,Commercial,True,False
+AUTH0000470,PRV00202,HMO,DME,2025-05,False,Approved,,33.8,168,CareFirst,NY,Oncology,In Network,Aetna Health,Commercial,True,False
+AUTH0000471,PRV00014,PPO,DME,2025-04,False,Approved,,39.2,168,NorthStar,CA,Imaging,Pending,CVS Health Plan,Commercial,True,False
+AUTH0000472,PRV00197,HMO,Behavioral,2025-04,False,Denied,Benefit exclusion,62.0,168,Summit,FL,Behavioral Health,In Network,Aetna Health,Commercial,True,True
+AUTH0000473,PRV00204,MA,DME,2025-04,False,Denied,Medical necessity,22.6,168,Unity,TX,Behavioral Health,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000474,PRV00038,MA,DME,2025-10,False,Pending,,167.7,168,Summit,NY,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000475,PRV00001,HMO,DME,2026-04,False,Approved,,67.4,168,Summit,NY,Orthopedics,In Network,Aetna Health,Commercial,True,False
+AUTH0000476,PRV00230,MA,Specialty Rx,2026-04,False,Approved,,34.6,168,CareFirst,FL,Imaging,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000477,PRV00155,PPO,Behavioral,2026-01,False,Denied,Benefit exclusion,60.1,168,Unity,TX,Oncology,Pending,CVS Health Plan,Commercial,True,True
+AUTH0000478,PRV00139,HMO,DME,2026-03,False,Approved,,69.6,168,CareFirst,CA,Cardiology,In Network,Aetna Health,Commercial,True,False
+AUTH0000479,PRV00146,HMO,Imaging,2025-06,False,Approved,,5.8,168,NorthStar,NY,Oncology,In Network,Aetna Health,Commercial,True,False
+AUTH0000480,PRV00181,PPO,Behavioral,2025-07,False,Approved,,54.0,168,Unity,CA,Imaging,Out of Network,CVS Health Plan,Commercial,True,False
+AUTH0000481,PRV00140,HMO,Imaging,2025-02,False,Denied,Benefit exclusion,184.1,168,CareFirst,FL,Imaging,Pending,Aetna Health,Commercial,False,True
+AUTH0000482,PRV00182,PPO,Specialty Rx,2025-09,False,Approved,,23.9,168,Summit,CA,Behavioral Health,Out of Network,CVS Health Plan,Commercial,True,False
+AUTH0000483,PRV00110,PPO,Imaging,2025-01,False,Approved,,6.5,168,Summit,FL,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000484,PRV00005,PPO,Imaging,2025-01,False,Approved,,25.5,168,CareFirst,CA,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000485,PRV00015,MEDICAID,Specialty Rx,2025-03,False,Approved,,14.4,168,Summit,OH,Cardiology,In Network,StateCare,Medicaid,True,False
+AUTH0000486,PRV00181,PPO,DME,2025-12,False,Withdrawn,,42.4,168,Unity,CA,Imaging,Out of Network,CVS Health Plan,Commercial,True,False
+AUTH0000487,PRV00046,PPO,DME,2026-03,False,Approved,,28.6,168,Unity,TX,Oncology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000488,PRV00024,HMO,Surgery,2026-01,False,Approved,,32.8,168,CareFirst,FL,Imaging,In Network,Aetna Health,Commercial,True,False
+AUTH0000489,PRV00166,MEDICAID,Behavioral,2025-01,False,Denied,Out-of-network provider,69.8,168,Summit,OH,Behavioral Health,Pending,StateCare,Medicaid,True,True
+AUTH0000490,PRV00038,MA,Behavioral,2026-02,False,Approved,,7.0,168,Summit,NY,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000491,PRV00213,MA,Specialty Rx,2025-06,False,Withdrawn,,34.5,168,NorthStar,FL,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000492,PRV00074,HMO,Imaging,2025-08,False,Denied,Duplicate request,24.8,168,NorthStar,CA,Orthopedics,In Network,Aetna Health,Commercial,True,True
+AUTH0000493,PRV00115,MA,Behavioral,2025-02,False,Approved,,25.7,168,CareFirst,TX,Cardiology,Out of Network,SilverCare,Medicare Advantage,True,False
+AUTH0000494,PRV00104,PPO,DME,2026-02,False,Approved,,25.1,168,CareFirst,FL,Imaging,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000495,PRV00093,PPO,DME,2025-05,True,Approved,,16.4,72,NorthStar,OH,Orthopedics,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000496,PRV00147,MA,Imaging,2025-10,True,Denied,Duplicate request,41.2,72,Unity,FL,Behavioral Health,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000497,PRV00200,PPO,Imaging,2026-01,False,Approved,,29.9,168,NorthStar,TX,Imaging,Pending,CVS Health Plan,Commercial,True,False
+AUTH0000498,PRV00058,HMO,Specialty Rx,2025-05,False,Approved,,74.4,168,NorthStar,NY,Cardiology,In Network,Aetna Health,Commercial,True,False
+AUTH0000499,PRV00009,MEDICAID,Imaging,2025-06,False,Approved,,51.4,168,CareFirst,CA,Cardiology,In Network,StateCare,Medicaid,True,False
+AUTH0000500,PRV00174,MA,Behavioral,2025-12,False,Approved,,7.0,168,NorthStar,FL,Orthopedics,Out of Network,SilverCare,Medicare Advantage,True,False
+AUTH0000501,PRV00143,PPO,Imaging,2025-05,False,Approved,,54.4,168,CareFirst,FL,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000502,PRV00107,MEDICAID,Specialty Rx,2025-08,False,Approved,,77.4,168,CareFirst,OH,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000503,PRV00233,HMO,Behavioral,2025-10,False,Approved,,16.6,168,Summit,CA,Imaging,In Network,Aetna Health,Commercial,True,False
+AUTH0000504,PRV00080,HMO,Specialty Rx,2025-03,True,Approved,,19.3,72,CareFirst,OH,Oncology,In Network,Aetna Health,Commercial,True,False
+AUTH0000505,PRV00103,MA,Specialty Rx,2025-11,True,Denied,Duplicate request,19.5,72,CareFirst,CA,Imaging,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000506,PRV00206,MEDICAID,Specialty Rx,2025-01,False,Approved,,43.9,168,Summit,OH,Cardiology,Pending,StateCare,Medicaid,True,False
+AUTH0000507,PRV00072,MEDICAID,Surgery,2025-04,False,Approved,,7.8,168,Unity,CA,Cardiology,In Network,StateCare,Medicaid,True,False
+AUTH0000508,PRV00237,HMO,Imaging,2025-03,False,Approved,,10.5,168,Summit,CA,Imaging,In Network,Aetna Health,Commercial,True,False
+AUTH0000509,PRV00089,MA,Specialty Rx,2025-04,False,Approved,,108.0,168,Summit,CA,Behavioral Health,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000510,PRV00176,MA,Surgery,2025-03,False,Approved,,24.4,168,CareFirst,OH,Cardiology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000511,PRV00137,PPO,Specialty Rx,2025-10,False,Denied,Out-of-network provider,10.0,168,NorthStar,NY,Oncology,In Network,CVS Health Plan,Commercial,True,True
+AUTH0000512,PRV00186,MA,Imaging,2025-03,False,Approved,,43.8,168,Summit,NY,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000513,PRV00211,MEDICAID,Specialty Rx,2025-11,True,Denied,Benefit exclusion,37.9,72,Summit,CA,Oncology,Pending,StateCare,Medicaid,True,True
+AUTH0000514,PRV00037,HMO,Imaging,2025-11,False,Denied,Medical necessity,26.5,168,CareFirst,CA,Behavioral Health,Out of Network,Aetna Health,Commercial,True,True
+AUTH0000515,PRV00175,MEDICAID,Imaging,2025-02,True,Approved,,32.5,72,NorthStar,CA,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000516,PRV00100,MA,Behavioral,2025-02,False,Approved,,41.8,168,CareFirst,CA,Imaging,Out of Network,SilverCare,Medicare Advantage,True,False
+AUTH0000517,PRV00082,MA,Surgery,2025-12,False,Withdrawn,,28.9,168,CareFirst,CA,Behavioral Health,Out of Network,SilverCare,Medicare Advantage,True,False
+AUTH0000518,PRV00183,MA,Surgery,2025-11,False,Approved,,18.8,168,Summit,FL,Behavioral Health,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000519,PRV00091,PPO,DME,2025-03,True,Denied,Out-of-network provider,66.2,72,CareFirst,TX,Behavioral Health,In Network,CVS Health Plan,Commercial,True,True
+AUTH0000520,PRV00039,HMO,Surgery,2025-10,True,Denied,Benefit exclusion,65.2,72,Summit,NY,Oncology,In Network,Aetna Health,Commercial,True,True
+AUTH0000521,PRV00152,HMO,Behavioral,2025-02,True,Denied,Benefit exclusion,11.7,72,CareFirst,FL,Cardiology,Pending,Aetna Health,Commercial,True,True
+AUTH0000522,PRV00227,MEDICAID,Imaging,2025-07,False,Denied,Missing clinical documentation,75.7,168,Summit,FL,Oncology,Out of Network,StateCare,Medicaid,True,True
+AUTH0000523,PRV00150,MA,Imaging,2025-12,False,Approved,,18.1,168,Unity,TX,Cardiology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000524,PRV00075,HMO,Specialty Rx,2025-07,False,Approved,,30.4,168,CareFirst,FL,Cardiology,In Network,Aetna Health,Commercial,True,False
+AUTH0000525,PRV00027,HMO,Specialty Rx,2025-10,False,Approved,,42.1,168,Unity,OH,Behavioral Health,Pending,Aetna Health,Commercial,True,False
+AUTH0000526,PRV00063,MEDICAID,Imaging,2026-02,True,Denied,Out-of-network provider,57.7,72,Unity,CA,Behavioral Health,Out of Network,StateCare,Medicaid,True,True
+AUTH0000527,PRV00138,PPO,Specialty Rx,2025-05,False,Denied,Missing clinical documentation,51.4,168,NorthStar,FL,Cardiology,In Network,CVS Health Plan,Commercial,True,True
+AUTH0000528,PRV00064,MEDICAID,Behavioral,2025-12,False,Withdrawn,,15.3,168,Unity,TX,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000529,PRV00179,MA,Behavioral,2025-01,False,Approved,,15.4,168,Unity,OH,Behavioral Health,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000530,PRV00089,MA,Imaging,2025-11,False,Approved,,49.4,168,Summit,CA,Behavioral Health,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000531,PRV00030,MA,Specialty Rx,2025-05,False,Denied,Duplicate request,37.9,168,NorthStar,FL,Behavioral Health,Out of Network,SilverCare,Medicare Advantage,True,True
+AUTH0000532,PRV00155,PPO,Surgery,2025-07,False,Approved,,28.6,168,Unity,TX,Oncology,Pending,CVS Health Plan,Commercial,True,False
+AUTH0000533,PRV00186,MEDICAID,Specialty Rx,2025-12,False,Denied,Out-of-network provider,24.6,168,Summit,NY,Oncology,In Network,StateCare,Medicaid,True,True
+AUTH0000534,PRV00213,MEDICAID,Imaging,2025-03,False,Approved,,42.3,168,NorthStar,FL,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000535,PRV00035,HMO,Surgery,2025-01,True,Denied,Benefit exclusion,31.0,72,CareFirst,OH,Behavioral Health,In Network,Aetna Health,Commercial,True,True
+AUTH0000536,PRV00193,PPO,Imaging,2025-09,False,Approved,,64.1,168,NorthStar,CA,Behavioral Health,Out of Network,CVS Health Plan,Commercial,True,False
+AUTH0000537,PRV00020,MA,Imaging,2026-04,False,Withdrawn,,47.9,168,Summit,TX,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000538,PRV00223,HMO,Imaging,2025-08,False,Approved,,35.1,168,CareFirst,CA,Orthopedics,In Network,Aetna Health,Commercial,True,False
+AUTH0000539,PRV00133,MA,Behavioral,2025-09,True,Approved,,38.9,72,Summit,NY,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000540,PRV00038,HMO,Specialty Rx,2025-11,False,Approved,,44.0,168,Summit,NY,Oncology,In Network,Aetna Health,Commercial,True,False
+AUTH0000541,PRV00187,PPO,Specialty Rx,2025-12,False,Approved,,19.4,168,Unity,FL,Orthopedics,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000542,PRV00194,PPO,Behavioral,2025-07,False,Denied,Medical necessity,71.7,168,Unity,CA,Behavioral Health,In Network,CVS Health Plan,Commercial,True,True
+AUTH0000543,PRV00147,MA,Surgery,2025-05,False,Approved,,50.3,168,Unity,FL,Behavioral Health,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000544,PRV00107,PPO,Imaging,2026-02,False,Denied,Benefit exclusion,13.0,168,CareFirst,OH,Oncology,In Network,CVS Health Plan,Commercial,True,True
+AUTH0000545,PRV00145,MA,Specialty Rx,2025-07,True,Approved,,26.1,72,Unity,FL,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000546,PRV00182,MA,Behavioral,2025-09,False,Approved,,43.2,168,Summit,CA,Behavioral Health,Out of Network,SilverCare,Medicare Advantage,True,False
+AUTH0000547,PRV00022,MEDICAID,Imaging,2025-04,False,Pending,,37.5,168,NorthStar,OH,Cardiology,In Network,StateCare,Medicaid,True,False
+AUTH0000548,PRV00002,MEDICAID,DME,2025-01,False,Approved,,71.6,168,Summit,OH,Cardiology,Out of Network,StateCare,Medicaid,True,False
+AUTH0000549,PRV00138,PPO,DME,2025-09,False,Approved,,40.6,168,NorthStar,FL,Cardiology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000550,PRV00200,MA,DME,2025-02,False,Approved,,51.1,168,NorthStar,TX,Imaging,Pending,SilverCare,Medicare Advantage,True,False
+AUTH0000551,PRV00123,PPO,DME,2026-04,True,Approved,,34.9,72,CareFirst,NY,Imaging,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000552,PRV00004,PPO,Surgery,2026-03,False,Approved,,46.8,168,CareFirst,NY,Behavioral Health,Pending,CVS Health Plan,Commercial,True,False
+AUTH0000553,PRV00003,PPO,Behavioral,2025-04,False,Approved,,29.4,168,NorthStar,OH,Behavioral Health,Out of Network,CVS Health Plan,Commercial,True,False
+AUTH0000554,PRV00145,MA,DME,2026-03,False,Approved,,37.6,168,Unity,FL,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000555,PRV00183,HMO,Specialty Rx,2025-04,False,Approved,,25.6,168,Summit,FL,Behavioral Health,In Network,Aetna Health,Commercial,True,False
+AUTH0000556,PRV00128,MA,Imaging,2026-02,False,Denied,Medical necessity,9.9,168,Summit,NY,Oncology,Out of Network,SilverCare,Medicare Advantage,True,True
+AUTH0000557,PRV00052,MEDICAID,DME,2025-01,False,Approved,,114.1,168,Summit,TX,Orthopedics,Pending,StateCare,Medicaid,True,False
+AUTH0000558,PRV00062,PPO,Behavioral,2025-05,True,Approved,,49.9,72,Unity,CA,Cardiology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000559,PRV00111,PPO,DME,2025-11,False,Approved,,11.6,168,NorthStar,TX,Oncology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000560,PRV00033,MA,Specialty Rx,2025-07,True,Approved,,21.6,72,CareFirst,NY,Imaging,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000561,PRV00109,MA,DME,2025-04,True,Approved,,55.9,72,CareFirst,OH,Orthopedics,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000562,PRV00037,HMO,Behavioral,2025-08,False,Approved,,33.2,168,CareFirst,CA,Behavioral Health,Out of Network,Aetna Health,Commercial,True,False
+AUTH0000563,PRV00163,MA,Behavioral,2025-03,False,Pending,,28.6,168,NorthStar,NY,Behavioral Health,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000564,PRV00175,PPO,DME,2026-02,True,Approved,,18.4,72,NorthStar,CA,Oncology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000565,PRV00206,PPO,Imaging,2025-05,False,Withdrawn,,93.8,168,Summit,OH,Cardiology,Pending,CVS Health Plan,Commercial,True,False
+AUTH0000566,PRV00048,MA,DME,2026-01,False,Approved,,37.0,168,CareFirst,CA,Imaging,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000567,PRV00187,MA,DME,2025-07,False,Approved,,8.3,168,Unity,FL,Orthopedics,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000568,PRV00197,MA,DME,2026-01,False,Denied,Benefit exclusion,73.3,168,Summit,FL,Behavioral Health,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000569,PRV00050,PPO,Imaging,2025-05,True,Denied,Medical necessity,93.3,72,Unity,CA,Behavioral Health,In Network,CVS Health Plan,Commercial,False,True
+AUTH0000570,PRV00212,MEDICAID,Behavioral,2025-03,False,Approved,,30.7,168,CareFirst,FL,Orthopedics,In Network,StateCare,Medicaid,True,False
+AUTH0000571,PRV00054,HMO,Surgery,2025-02,False,Denied,Medical necessity,62.7,168,CareFirst,NY,Imaging,In Network,Aetna Health,Commercial,True,True
+AUTH0000572,PRV00068,MEDICAID,Surgery,2025-02,False,Approved,,17.3,168,Summit,NY,Cardiology,Pending,StateCare,Medicaid,True,False
+AUTH0000573,PRV00102,HMO,Imaging,2025-08,False,Approved,,77.4,168,Summit,TX,Oncology,Pending,Aetna Health,Commercial,True,False
+AUTH0000574,PRV00195,MEDICAID,Behavioral,2025-12,False,Approved,,12.6,168,Unity,OH,Oncology,Out of Network,StateCare,Medicaid,True,False
+AUTH0000575,PRV00087,MEDICAID,Specialty Rx,2026-02,False,Approved,,77.8,168,NorthStar,NY,Orthopedics,In Network,StateCare,Medicaid,True,False
+AUTH0000576,PRV00193,HMO,Specialty Rx,2025-07,True,Denied,Out-of-network provider,22.6,72,NorthStar,CA,Behavioral Health,Out of Network,Aetna Health,Commercial,True,True
+AUTH0000577,PRV00172,MA,Surgery,2026-01,False,Approved,,31.3,168,Unity,FL,Imaging,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000578,PRV00139,MA,Surgery,2026-02,False,Approved,,31.9,168,CareFirst,CA,Cardiology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000579,PRV00131,PPO,Surgery,2025-11,False,Approved,,76.7,168,Unity,NY,Imaging,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000580,PRV00118,HMO,Imaging,2025-11,False,Approved,,83.2,168,Summit,OH,Oncology,In Network,Aetna Health,Commercial,True,False
+AUTH0000581,PRV00108,HMO,Imaging,2025-07,False,Approved,,51.6,168,Unity,TX,Cardiology,In Network,Aetna Health,Commercial,True,False
+AUTH0000582,PRV00073,HMO,Imaging,2025-12,False,Approved,,18.0,168,NorthStar,NY,Cardiology,Pending,Aetna Health,Commercial,True,False
+AUTH0000583,PRV00145,HMO,Surgery,2026-02,False,Approved,,52.9,168,Unity,FL,Oncology,In Network,Aetna Health,Commercial,True,False
+AUTH0000584,PRV00013,MEDICAID,Specialty Rx,2025-10,True,Approved,,24.8,72,Unity,NY,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000585,PRV00091,PPO,DME,2025-11,False,Approved,,30.0,168,CareFirst,TX,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000586,PRV00107,PPO,DME,2025-01,False,Pending,,38.2,168,CareFirst,OH,Oncology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000587,PRV00205,MA,Imaging,2025-02,False,Denied,Medical necessity,63.3,168,NorthStar,NY,Cardiology,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000588,PRV00213,MA,Surgery,2025-10,False,Approved,,29.6,168,NorthStar,FL,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000589,PRV00179,HMO,DME,2026-01,False,Approved,,38.9,168,Unity,OH,Behavioral Health,In Network,Aetna Health,Commercial,True,False
+AUTH0000590,PRV00042,MEDICAID,Surgery,2025-08,False,Approved,,49.6,168,Summit,FL,Behavioral Health,In Network,StateCare,Medicaid,True,False
+AUTH0000591,PRV00191,MA,Specialty Rx,2025-08,False,Approved,,13.5,168,NorthStar,CA,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000592,PRV00189,MA,Behavioral,2025-06,True,Denied,Out-of-network provider,5.1,72,NorthStar,TX,Orthopedics,Out of Network,SilverCare,Medicare Advantage,True,True
+AUTH0000593,PRV00237,HMO,Imaging,2025-08,False,Approved,,65.0,168,Summit,CA,Imaging,In Network,Aetna Health,Commercial,True,False
+AUTH0000594,PRV00145,MEDICAID,Imaging,2026-02,True,Approved,,27.9,72,Unity,FL,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000595,PRV00164,MA,Surgery,2025-01,False,Approved,,16.3,168,Summit,TX,Imaging,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000596,PRV00075,MA,Specialty Rx,2025-10,False,Approved,,37.3,168,CareFirst,FL,Cardiology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000597,PRV00156,PPO,Imaging,2025-02,True,Approved,,61.2,72,CareFirst,OH,Oncology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000598,PRV00120,MA,Behavioral,2025-06,False,Approved,,31.0,168,Unity,FL,Behavioral Health,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000599,PRV00183,HMO,DME,2026-02,False,Approved,,114.5,168,Summit,FL,Behavioral Health,In Network,Aetna Health,Commercial,True,False
+AUTH0000600,PRV00014,HMO,DME,2025-09,False,Approved,,26.7,168,NorthStar,CA,Imaging,Pending,Aetna Health,Commercial,True,False
+AUTH0000601,PRV00151,MEDICAID,Specialty Rx,2025-06,False,Approved,,36.6,168,NorthStar,FL,Cardiology,In Network,StateCare,Medicaid,True,False
+AUTH0000602,PRV00141,MA,Surgery,2025-09,False,Pending,,57.5,168,NorthStar,TX,Cardiology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000603,PRV00229,PPO,Surgery,2025-04,False,Withdrawn,,16.1,168,CareFirst,FL,Cardiology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000604,PRV00237,MEDICAID,Surgery,2025-06,False,Denied,Benefit exclusion,49.7,168,Summit,CA,Imaging,In Network,StateCare,Medicaid,True,True
+AUTH0000605,PRV00097,MEDICAID,Specialty Rx,2025-08,False,Approved,,37.9,168,NorthStar,TX,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000606,PRV00126,MA,Specialty Rx,2025-08,False,Denied,Medical necessity,32.6,168,CareFirst,TX,Orthopedics,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000607,PRV00088,HMO,DME,2025-12,False,Approved,,43.3,168,CareFirst,CA,Cardiology,In Network,Aetna Health,Commercial,True,False
+AUTH0000608,PRV00011,MA,Imaging,2026-02,True,Approved,,25.2,72,Unity,TX,Cardiology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000609,PRV00020,MEDICAID,Imaging,2025-04,False,Denied,Out-of-network provider,70.8,168,Summit,TX,Oncology,In Network,StateCare,Medicaid,True,True
+AUTH0000610,PRV00022,MA,DME,2025-07,False,Approved,,32.5,168,NorthStar,OH,Cardiology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000611,PRV00226,MEDICAID,Behavioral,2025-04,False,Approved,,56.5,168,Unity,FL,Orthopedics,In Network,StateCare,Medicaid,True,False
+AUTH0000612,PRV00099,MA,Behavioral,2026-01,True,Pending,,136.1,72,NorthStar,FL,Orthopedics,In Network,SilverCare,Medicare Advantage,False,False
+AUTH0000613,PRV00019,PPO,Imaging,2026-02,True,Approved,,45.1,72,CareFirst,FL,Imaging,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000614,PRV00065,PPO,Specialty Rx,2026-03,True,Approved,,41.4,72,Unity,FL,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000615,PRV00218,MA,DME,2025-09,False,Approved,,11.1,168,Unity,CA,Orthopedics,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000616,PRV00179,HMO,Specialty Rx,2026-02,False,Approved,,19.1,168,Unity,OH,Behavioral Health,In Network,Aetna Health,Commercial,True,False
+AUTH0000617,PRV00085,MA,Specialty Rx,2025-06,False,Approved,,44.0,168,CareFirst,CA,Cardiology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000618,PRV00083,MA,Specialty Rx,2025-01,False,Approved,,16.6,168,CareFirst,FL,Cardiology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000619,PRV00237,HMO,Surgery,2025-06,False,Withdrawn,,25.8,168,Summit,CA,Imaging,In Network,Aetna Health,Commercial,True,False
+AUTH0000620,PRV00100,PPO,Imaging,2025-04,True,Denied,Out-of-network provider,26.3,72,CareFirst,CA,Imaging,Out of Network,CVS Health Plan,Commercial,True,True
+AUTH0000621,PRV00031,MA,Behavioral,2025-12,False,Approved,,6.7,168,Unity,NY,Orthopedics,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000622,PRV00161,MA,Surgery,2025-07,True,Approved,,12.3,72,CareFirst,NY,Behavioral Health,Pending,SilverCare,Medicare Advantage,True,False
+AUTH0000623,PRV00058,MEDICAID,Imaging,2025-05,False,Approved,,46.0,168,NorthStar,NY,Cardiology,In Network,StateCare,Medicaid,True,False
+AUTH0000624,PRV00152,MEDICAID,Specialty Rx,2025-07,False,Denied,Missing clinical documentation,58.3,168,CareFirst,FL,Cardiology,Pending,StateCare,Medicaid,True,True
+AUTH0000625,PRV00189,MEDICAID,Imaging,2025-05,False,Denied,Medical necessity,32.4,168,NorthStar,TX,Orthopedics,Out of Network,StateCare,Medicaid,True,True
+AUTH0000626,PRV00136,PPO,Surgery,2026-04,False,Approved,,10.9,168,NorthStar,CA,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000627,PRV00093,MA,Behavioral,2025-01,False,Approved,,15.6,168,NorthStar,OH,Orthopedics,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000628,PRV00146,PPO,DME,2025-12,False,Approved,,16.5,168,NorthStar,NY,Oncology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000629,PRV00105,HMO,Imaging,2025-07,False,Approved,,16.8,168,CareFirst,FL,Behavioral Health,In Network,Aetna Health,Commercial,True,False
+AUTH0000630,PRV00145,MA,Imaging,2026-04,False,Pending,,84.5,168,Unity,FL,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000631,PRV00048,HMO,DME,2025-06,False,Approved,,56.3,168,CareFirst,CA,Imaging,In Network,Aetna Health,Commercial,True,False
+AUTH0000632,PRV00182,PPO,DME,2025-12,False,Approved,,63.4,168,Summit,CA,Behavioral Health,Out of Network,CVS Health Plan,Commercial,True,False
+AUTH0000633,PRV00037,PPO,Surgery,2025-03,False,Approved,,23.7,168,CareFirst,CA,Behavioral Health,Out of Network,CVS Health Plan,Commercial,True,False
+AUTH0000634,PRV00068,MEDICAID,Surgery,2025-06,False,Approved,,23.9,168,Summit,NY,Cardiology,Pending,StateCare,Medicaid,True,False
+AUTH0000635,PRV00206,MA,DME,2025-12,False,Denied,Medical necessity,27.3,168,Summit,OH,Cardiology,Pending,SilverCare,Medicare Advantage,True,True
+AUTH0000636,PRV00127,MEDICAID,Surgery,2025-04,False,Approved,,5.5,168,Summit,OH,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000637,PRV00142,HMO,Imaging,2025-02,False,Approved,,38.9,168,NorthStar,OH,Behavioral Health,Pending,Aetna Health,Commercial,True,False
+AUTH0000638,PRV00165,HMO,Behavioral,2025-11,False,Approved,,79.8,168,CareFirst,CA,Imaging,In Network,Aetna Health,Commercial,True,False
+AUTH0000639,PRV00188,MA,Behavioral,2025-05,True,Approved,,47.3,72,NorthStar,NY,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000640,PRV00019,HMO,DME,2025-12,False,Approved,,29.7,168,CareFirst,FL,Imaging,In Network,Aetna Health,Commercial,True,False
+AUTH0000641,PRV00087,MA,Behavioral,2025-03,True,Approved,,38.1,72,NorthStar,NY,Orthopedics,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000642,PRV00176,MA,Behavioral,2026-04,False,Approved,,53.4,168,CareFirst,OH,Cardiology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000643,PRV00116,MA,Surgery,2025-12,False,Approved,,13.4,168,Unity,CA,Imaging,Out of Network,SilverCare,Medicare Advantage,True,False
+AUTH0000644,PRV00109,PPO,Imaging,2025-10,False,Approved,,14.2,168,CareFirst,OH,Orthopedics,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000645,PRV00219,MA,Imaging,2025-01,False,Approved,,25.9,168,CareFirst,OH,Orthopedics,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000646,PRV00231,HMO,Behavioral,2025-11,False,Approved,,25.0,168,Summit,CA,Orthopedics,In Network,Aetna Health,Commercial,True,False
+AUTH0000647,PRV00217,MEDICAID,Imaging,2026-01,False,Approved,,60.3,168,NorthStar,FL,Cardiology,In Network,StateCare,Medicaid,True,False
+AUTH0000648,PRV00012,PPO,DME,2025-09,False,Approved,,67.9,168,NorthStar,FL,Cardiology,Out of Network,CVS Health Plan,Commercial,True,False
+AUTH0000649,PRV00142,MEDICAID,Imaging,2025-06,False,Denied,Duplicate request,96.6,168,NorthStar,OH,Behavioral Health,Pending,StateCare,Medicaid,True,True
+AUTH0000650,PRV00032,MA,Behavioral,2025-12,False,Approved,,20.2,168,NorthStar,NY,Cardiology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000651,PRV00163,HMO,Imaging,2025-08,False,Denied,Benefit exclusion,66.3,168,NorthStar,NY,Behavioral Health,In Network,Aetna Health,Commercial,True,True
+AUTH0000652,PRV00059,PPO,Imaging,2026-02,False,Approved,,13.8,168,CareFirst,CA,Oncology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000653,PRV00017,MEDICAID,Behavioral,2025-09,False,Denied,Medical necessity,51.9,168,NorthStar,FL,Cardiology,In Network,StateCare,Medicaid,True,True
+AUTH0000654,PRV00156,MA,Surgery,2026-01,False,Approved,,37.0,168,CareFirst,OH,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000655,PRV00082,MEDICAID,DME,2025-06,False,Denied,Missing clinical documentation,22.0,168,CareFirst,CA,Behavioral Health,Out of Network,StateCare,Medicaid,True,True
+AUTH0000656,PRV00223,HMO,Imaging,2026-04,True,Approved,,13.2,72,CareFirst,CA,Orthopedics,In Network,Aetna Health,Commercial,True,False
+AUTH0000657,PRV00136,PPO,Surgery,2025-11,False,Approved,,41.1,168,NorthStar,CA,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000658,PRV00024,PPO,DME,2026-03,False,Approved,,7.4,168,CareFirst,FL,Imaging,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000659,PRV00106,HMO,Specialty Rx,2025-10,False,Approved,,39.6,168,NorthStar,NY,Imaging,In Network,Aetna Health,Commercial,True,False
+AUTH0000660,PRV00200,HMO,Surgery,2025-04,False,Approved,,39.5,168,NorthStar,TX,Imaging,Pending,Aetna Health,Commercial,True,False
+AUTH0000661,PRV00073,HMO,Imaging,2025-12,False,Approved,,36.1,168,NorthStar,NY,Cardiology,Pending,Aetna Health,Commercial,True,False
+AUTH0000662,PRV00160,MA,Specialty Rx,2025-10,False,Approved,,17.6,168,Unity,OH,Imaging,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000663,PRV00168,PPO,DME,2025-08,False,Withdrawn,,31.7,168,CareFirst,FL,Orthopedics,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000664,PRV00070,HMO,DME,2026-04,False,Denied,Duplicate request,24.0,168,CareFirst,TX,Oncology,In Network,Aetna Health,Commercial,True,True
+AUTH0000665,PRV00056,MA,Surgery,2025-09,False,Withdrawn,,4.8,168,CareFirst,NY,Behavioral Health,Out of Network,SilverCare,Medicare Advantage,True,False
+AUTH0000666,PRV00178,PPO,Surgery,2025-12,False,Pending,,13.0,168,NorthStar,CA,Imaging,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000667,PRV00218,MA,Surgery,2026-04,False,Denied,Benefit exclusion,49.1,168,Unity,CA,Orthopedics,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000668,PRV00096,PPO,Behavioral,2026-02,False,Approved,,31.2,168,Summit,FL,Imaging,Pending,CVS Health Plan,Commercial,True,False
+AUTH0000669,PRV00049,HMO,Specialty Rx,2026-03,False,Approved,,33.2,168,CareFirst,OH,Orthopedics,In Network,Aetna Health,Commercial,True,False
+AUTH0000670,PRV00124,MA,Surgery,2026-01,False,Approved,,15.5,168,NorthStar,CA,Behavioral Health,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000671,PRV00172,HMO,DME,2026-04,False,Approved,,44.2,168,Unity,FL,Imaging,In Network,Aetna Health,Commercial,True,False
+AUTH0000672,PRV00142,PPO,Imaging,2025-09,True,Denied,Medical necessity,19.0,72,NorthStar,OH,Behavioral Health,Pending,CVS Health Plan,Commercial,True,True
+AUTH0000673,PRV00118,HMO,Specialty Rx,2025-08,False,Denied,Out-of-network provider,32.9,168,Summit,OH,Oncology,In Network,Aetna Health,Commercial,True,True
+AUTH0000674,PRV00047,MA,Surgery,2026-03,False,Approved,,74.0,168,Summit,CA,Orthopedics,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000675,PRV00175,MA,Specialty Rx,2025-12,False,Approved,,46.0,168,NorthStar,CA,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000676,PRV00134,HMO,Behavioral,2025-03,False,Approved,,60.1,168,CareFirst,NY,Oncology,Out of Network,Aetna Health,Commercial,True,False
+AUTH0000677,PRV00097,MA,Specialty Rx,2025-08,False,Approved,,28.1,168,NorthStar,TX,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000678,PRV00159,MA,Behavioral,2026-02,False,Approved,,65.2,168,CareFirst,CA,Cardiology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000679,PRV00084,PPO,Imaging,2025-03,False,Approved,,6.3,168,Summit,TX,Oncology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000680,PRV00040,HMO,Surgery,2025-09,False,Denied,Benefit exclusion,24.9,168,Unity,NY,Cardiology,In Network,Aetna Health,Commercial,True,True
+AUTH0000681,PRV00154,MA,Behavioral,2025-04,False,Approved,,23.2,168,Summit,FL,Orthopedics,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000682,PRV00064,MEDICAID,Surgery,2025-11,False,Approved,,51.4,168,Unity,TX,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000683,PRV00231,HMO,DME,2025-10,False,Approved,,8.7,168,Summit,CA,Orthopedics,In Network,Aetna Health,Commercial,True,False
+AUTH0000684,PRV00077,MEDICAID,Behavioral,2025-05,False,Approved,,16.3,168,Unity,TX,Imaging,In Network,StateCare,Medicaid,True,False
+AUTH0000685,PRV00165,MA,Behavioral,2025-02,False,Approved,,45.7,168,CareFirst,CA,Imaging,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000686,PRV00047,HMO,Imaging,2026-04,False,Pending,,58.2,168,Summit,CA,Orthopedics,In Network,Aetna Health,Commercial,True,False
+AUTH0000687,PRV00003,PPO,Imaging,2025-04,False,Approved,,30.6,168,NorthStar,OH,Behavioral Health,Out of Network,CVS Health Plan,Commercial,True,False
+AUTH0000688,PRV00236,PPO,Surgery,2026-02,False,Approved,,60.0,168,CareFirst,NY,Imaging,Out of Network,CVS Health Plan,Commercial,True,False
+AUTH0000689,PRV00007,MA,Surgery,2025-02,False,Denied,Medical necessity,60.5,168,CareFirst,CA,Oncology,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000690,PRV00001,MEDICAID,Specialty Rx,2025-09,False,Pending,,8.9,168,Summit,NY,Orthopedics,In Network,StateCare,Medicaid,True,False
+AUTH0000691,PRV00051,PPO,Imaging,2025-02,False,Approved,,37.4,168,CareFirst,CA,Imaging,Out of Network,CVS Health Plan,Commercial,True,False
+AUTH0000692,PRV00018,PPO,Specialty Rx,2025-05,False,Approved,,0.3,168,Summit,CA,Imaging,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000693,PRV00084,MEDICAID,Imaging,2026-02,False,Approved,,86.3,168,Summit,TX,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000694,PRV00181,HMO,Behavioral,2026-03,False,Approved,,147.2,168,Unity,CA,Imaging,Out of Network,Aetna Health,Commercial,True,False
+AUTH0000695,PRV00038,MEDICAID,Imaging,2025-11,False,Approved,,62.7,168,Summit,NY,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000696,PRV00239,MEDICAID,Surgery,2026-04,False,Withdrawn,,13.9,168,NorthStar,FL,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000697,PRV00228,PPO,Surgery,2025-07,False,Approved,,20.2,168,CareFirst,NY,Oncology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000698,PRV00094,HMO,Surgery,2026-02,False,Denied,Medical necessity,29.9,168,NorthStar,FL,Imaging,In Network,Aetna Health,Commercial,True,True
+AUTH0000699,PRV00063,MA,Behavioral,2025-04,False,Denied,Medical necessity,40.5,168,Unity,CA,Behavioral Health,Out of Network,SilverCare,Medicare Advantage,True,True
+AUTH0000700,PRV00024,HMO,Behavioral,2025-08,False,Withdrawn,,53.4,168,CareFirst,FL,Imaging,In Network,Aetna Health,Commercial,True,False
+AUTH0000701,PRV00110,PPO,DME,2026-04,False,Approved,,53.0,168,Summit,FL,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000702,PRV00135,MA,Imaging,2025-01,False,Approved,,30.5,168,CareFirst,TX,Imaging,Out of Network,SilverCare,Medicare Advantage,True,False
+AUTH0000703,PRV00033,HMO,Specialty Rx,2025-01,False,Approved,,20.0,168,CareFirst,NY,Imaging,In Network,Aetna Health,Commercial,True,False
+AUTH0000704,PRV00232,HMO,Specialty Rx,2026-03,False,Approved,,100.5,168,CareFirst,FL,Orthopedics,Pending,Aetna Health,Commercial,True,False
+AUTH0000705,PRV00073,HMO,Surgery,2026-04,False,Approved,,28.7,168,NorthStar,NY,Cardiology,Pending,Aetna Health,Commercial,True,False
+AUTH0000706,PRV00144,HMO,Behavioral,2025-02,False,Denied,Medical necessity,55.5,168,Summit,TX,Behavioral Health,In Network,Aetna Health,Commercial,True,True
+AUTH0000707,PRV00130,MA,Behavioral,2025-10,False,Approved,,12.1,168,CareFirst,OH,Imaging,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000708,PRV00165,MA,DME,2025-06,False,Approved,,36.0,168,CareFirst,CA,Imaging,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000709,PRV00100,MEDICAID,Imaging,2025-09,False,Approved,,44.3,168,CareFirst,CA,Imaging,Out of Network,StateCare,Medicaid,True,False
+AUTH0000710,PRV00206,HMO,Surgery,2026-04,True,Approved,,135.4,72,Summit,OH,Cardiology,Pending,Aetna Health,Commercial,False,False
+AUTH0000711,PRV00021,PPO,Specialty Rx,2025-09,False,Approved,,61.9,168,Unity,OH,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000712,PRV00155,MEDICAID,DME,2025-10,False,Approved,,30.6,168,Unity,TX,Oncology,Pending,StateCare,Medicaid,True,False
+AUTH0000713,PRV00179,PPO,Behavioral,2025-10,False,Approved,,14.1,168,Unity,OH,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000714,PRV00186,MEDICAID,Behavioral,2025-05,False,Approved,,107.1,168,Summit,NY,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000715,PRV00232,PPO,Specialty Rx,2025-10,False,Denied,Duplicate request,48.1,168,CareFirst,FL,Orthopedics,Pending,CVS Health Plan,Commercial,True,True
+AUTH0000716,PRV00220,MEDICAID,Behavioral,2026-03,False,Denied,Medical necessity,31.3,168,Summit,NY,Orthopedics,In Network,StateCare,Medicaid,True,True
+AUTH0000717,PRV00056,HMO,Specialty Rx,2026-03,False,Approved,,10.7,168,CareFirst,NY,Behavioral Health,Out of Network,Aetna Health,Commercial,True,False
+AUTH0000718,PRV00089,MA,Behavioral,2026-02,False,Approved,,13.0,168,Summit,CA,Behavioral Health,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000719,PRV00053,MEDICAID,Specialty Rx,2025-10,False,Withdrawn,,13.1,168,Summit,TX,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000720,PRV00024,MEDICAID,Specialty Rx,2025-01,False,Approved,,96.3,168,CareFirst,FL,Imaging,In Network,StateCare,Medicaid,True,False
+AUTH0000721,PRV00181,MA,Surgery,2025-09,False,Approved,,112.9,168,Unity,CA,Imaging,Out of Network,SilverCare,Medicare Advantage,True,False
+AUTH0000722,PRV00221,HMO,Surgery,2025-01,False,Approved,,43.5,168,NorthStar,TX,Cardiology,In Network,Aetna Health,Commercial,True,False
+AUTH0000723,PRV00109,MEDICAID,DME,2025-05,False,Approved,,58.0,168,CareFirst,OH,Orthopedics,In Network,StateCare,Medicaid,True,False
+AUTH0000724,PRV00216,HMO,Behavioral,2025-08,False,Pending,,61.7,168,CareFirst,TX,Oncology,In Network,Aetna Health,Commercial,True,False
+AUTH0000725,PRV00009,MA,Imaging,2025-05,False,Denied,Benefit exclusion,15.8,168,CareFirst,CA,Cardiology,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000726,PRV00182,HMO,Imaging,2025-07,False,Approved,,8.6,168,Summit,CA,Behavioral Health,Out of Network,Aetna Health,Commercial,True,False
+AUTH0000727,PRV00011,MA,Imaging,2025-03,False,Approved,,28.7,168,Unity,TX,Cardiology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000728,PRV00152,MA,Behavioral,2026-01,False,Approved,,22.3,168,CareFirst,FL,Cardiology,Pending,SilverCare,Medicare Advantage,True,False
+AUTH0000729,PRV00235,MA,Behavioral,2025-05,True,Denied,Duplicate request,33.6,72,NorthStar,NY,Oncology,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000730,PRV00094,MA,Surgery,2025-02,False,Pending,,154.5,168,NorthStar,FL,Imaging,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000731,PRV00173,MEDICAID,DME,2026-02,False,Approved,,47.2,168,CareFirst,TX,Imaging,Pending,StateCare,Medicaid,True,False
+AUTH0000732,PRV00187,MEDICAID,Behavioral,2025-05,False,Approved,,31.4,168,Unity,FL,Orthopedics,In Network,StateCare,Medicaid,True,False
+AUTH0000733,PRV00123,MEDICAID,Imaging,2025-01,False,Denied,Out-of-network provider,14.4,168,CareFirst,NY,Imaging,In Network,StateCare,Medicaid,True,True
+AUTH0000734,PRV00100,MA,Specialty Rx,2025-08,False,Approved,,17.8,168,CareFirst,CA,Imaging,Out of Network,SilverCare,Medicare Advantage,True,False
+AUTH0000735,PRV00037,MA,Behavioral,2026-01,False,Approved,,52.1,168,CareFirst,CA,Behavioral Health,Out of Network,SilverCare,Medicare Advantage,True,False
+AUTH0000736,PRV00168,HMO,Behavioral,2026-03,False,Approved,,9.6,168,CareFirst,FL,Orthopedics,In Network,Aetna Health,Commercial,True,False
+AUTH0000737,PRV00218,MEDICAID,Specialty Rx,2025-05,False,Pending,,152.9,168,Unity,CA,Orthopedics,In Network,StateCare,Medicaid,True,False
+AUTH0000738,PRV00090,PPO,Behavioral,2025-08,False,Withdrawn,,34.0,168,NorthStar,TX,Behavioral Health,Pending,CVS Health Plan,Commercial,True,False
+AUTH0000739,PRV00090,PPO,Specialty Rx,2025-05,False,Approved,,30.8,168,NorthStar,TX,Behavioral Health,Pending,CVS Health Plan,Commercial,True,False
+AUTH0000740,PRV00042,MA,Specialty Rx,2025-06,False,Approved,,18.8,168,Summit,FL,Behavioral Health,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000741,PRV00078,MEDICAID,DME,2025-06,False,Denied,Duplicate request,18.6,168,Summit,NY,Behavioral Health,In Network,StateCare,Medicaid,True,True
+AUTH0000742,PRV00150,HMO,Imaging,2025-02,False,Denied,Missing clinical documentation,21.2,168,Unity,TX,Cardiology,In Network,Aetna Health,Commercial,True,True
+AUTH0000743,PRV00189,HMO,Behavioral,2026-01,False,Denied,Benefit exclusion,8.1,168,NorthStar,TX,Orthopedics,Out of Network,Aetna Health,Commercial,True,True
+AUTH0000744,PRV00224,MEDICAID,Surgery,2026-01,False,Withdrawn,,17.1,168,NorthStar,OH,Cardiology,In Network,StateCare,Medicaid,True,False
+AUTH0000745,PRV00196,MA,Surgery,2026-02,False,Withdrawn,,11.7,168,Unity,FL,Behavioral Health,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000746,PRV00121,MEDICAID,Imaging,2025-11,False,Approved,,46.7,168,NorthStar,NY,Orthopedics,In Network,StateCare,Medicaid,True,False
+AUTH0000747,PRV00004,MEDICAID,DME,2025-11,True,Denied,Medical necessity,14.3,72,CareFirst,NY,Behavioral Health,Pending,StateCare,Medicaid,True,True
+AUTH0000748,PRV00046,MA,Surgery,2026-03,False,Denied,Missing clinical documentation,20.8,168,Unity,TX,Oncology,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000749,PRV00132,HMO,Surgery,2026-02,False,Withdrawn,,15.2,168,CareFirst,FL,Cardiology,Out of Network,Aetna Health,Commercial,True,False
+AUTH0000750,PRV00150,HMO,Specialty Rx,2026-04,False,Approved,,23.2,168,Unity,TX,Cardiology,In Network,Aetna Health,Commercial,True,False
+AUTH0000751,PRV00084,HMO,Surgery,2025-11,False,Approved,,83.4,168,Summit,TX,Oncology,In Network,Aetna Health,Commercial,True,False
+AUTH0000752,PRV00140,MEDICAID,Behavioral,2025-06,False,Denied,Out-of-network provider,97.3,168,CareFirst,FL,Imaging,Pending,StateCare,Medicaid,True,True
+AUTH0000753,PRV00232,PPO,Behavioral,2026-03,False,Approved,,17.0,168,CareFirst,FL,Orthopedics,Pending,CVS Health Plan,Commercial,True,False
+AUTH0000754,PRV00178,MA,DME,2026-03,False,Denied,Duplicate request,13.9,168,NorthStar,CA,Imaging,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000755,PRV00075,MEDICAID,Specialty Rx,2026-03,False,Approved,,21.3,168,CareFirst,FL,Cardiology,In Network,StateCare,Medicaid,True,False
+AUTH0000756,PRV00235,HMO,DME,2025-04,False,Denied,Missing clinical documentation,11.6,168,NorthStar,NY,Oncology,In Network,Aetna Health,Commercial,True,True
+AUTH0000757,PRV00072,PPO,Behavioral,2026-03,False,Withdrawn,,23.4,168,Unity,CA,Cardiology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000758,PRV00034,HMO,Imaging,2025-08,False,Approved,,70.4,168,CareFirst,OH,Cardiology,In Network,Aetna Health,Commercial,True,False
+AUTH0000759,PRV00158,PPO,Specialty Rx,2025-09,True,Withdrawn,,106.5,72,Summit,OH,Cardiology,In Network,CVS Health Plan,Commercial,False,False
+AUTH0000760,PRV00175,PPO,Imaging,2025-06,False,Denied,Missing clinical documentation,26.2,168,NorthStar,CA,Oncology,In Network,CVS Health Plan,Commercial,True,True
+AUTH0000761,PRV00216,HMO,Behavioral,2025-05,False,Approved,,19.1,168,CareFirst,TX,Oncology,In Network,Aetna Health,Commercial,True,False
+AUTH0000762,PRV00021,HMO,DME,2026-01,False,Approved,,27.1,168,Unity,OH,Behavioral Health,In Network,Aetna Health,Commercial,True,False
+AUTH0000763,PRV00154,MEDICAID,Behavioral,2025-09,False,Approved,,21.1,168,Summit,FL,Orthopedics,In Network,StateCare,Medicaid,True,False
+AUTH0000764,PRV00231,HMO,DME,2025-08,False,Approved,,68.8,168,Summit,CA,Orthopedics,In Network,Aetna Health,Commercial,True,False
+AUTH0000765,PRV00134,MEDICAID,DME,2026-03,True,Denied,Missing clinical documentation,90.6,72,CareFirst,NY,Oncology,Out of Network,StateCare,Medicaid,False,True
+AUTH0000766,PRV00207,PPO,Imaging,2025-12,False,Denied,Benefit exclusion,12.7,168,CareFirst,FL,Orthopedics,In Network,CVS Health Plan,Commercial,True,True
+AUTH0000767,PRV00028,MA,Imaging,2025-04,False,Approved,,3.9,168,Summit,TX,Imaging,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000768,PRV00002,PPO,Specialty Rx,2026-04,True,Approved,,59.3,72,Summit,OH,Cardiology,Out of Network,CVS Health Plan,Commercial,True,False
+AUTH0000769,PRV00061,MA,Behavioral,2025-11,True,Pending,,48.4,72,Summit,OH,Cardiology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000770,PRV00218,HMO,Surgery,2025-09,False,Denied,Out-of-network provider,12.5,168,Unity,CA,Orthopedics,In Network,Aetna Health,Commercial,True,True
+AUTH0000771,PRV00191,MA,Surgery,2025-08,True,Denied,Benefit exclusion,22.0,72,NorthStar,CA,Oncology,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000772,PRV00176,MEDICAID,Imaging,2025-04,True,Withdrawn,,66.9,72,CareFirst,OH,Cardiology,In Network,StateCare,Medicaid,True,False
+AUTH0000773,PRV00032,MEDICAID,Imaging,2025-05,False,Denied,Duplicate request,57.6,168,NorthStar,NY,Cardiology,In Network,StateCare,Medicaid,True,True
+AUTH0000774,PRV00225,MA,Specialty Rx,2025-06,True,Approved,,52.0,72,NorthStar,OH,Cardiology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000775,PRV00225,PPO,Imaging,2025-04,False,Approved,,34.0,168,NorthStar,OH,Cardiology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000776,PRV00090,HMO,Specialty Rx,2025-05,False,Denied,Medical necessity,111.1,168,NorthStar,TX,Behavioral Health,Pending,Aetna Health,Commercial,True,True
+AUTH0000777,PRV00227,MEDICAID,Behavioral,2026-01,False,Approved,,85.6,168,Summit,FL,Oncology,Out of Network,StateCare,Medicaid,True,False
+AUTH0000778,PRV00059,HMO,Imaging,2025-03,False,Approved,,12.9,168,CareFirst,CA,Oncology,In Network,Aetna Health,Commercial,True,False
+AUTH0000779,PRV00153,HMO,Behavioral,2025-11,False,Withdrawn,,25.1,168,Summit,OH,Imaging,In Network,Aetna Health,Commercial,True,False
+AUTH0000780,PRV00121,HMO,DME,2025-12,False,Approved,,112.5,168,NorthStar,NY,Orthopedics,In Network,Aetna Health,Commercial,True,False
+AUTH0000781,PRV00072,HMO,Imaging,2025-05,False,Approved,,7.1,168,Unity,CA,Cardiology,In Network,Aetna Health,Commercial,True,False
+AUTH0000782,PRV00048,HMO,DME,2025-12,True,Approved,,41.7,72,CareFirst,CA,Imaging,In Network,Aetna Health,Commercial,True,False
+AUTH0000783,PRV00221,MEDICAID,Behavioral,2025-12,False,Withdrawn,,76.3,168,NorthStar,TX,Cardiology,In Network,StateCare,Medicaid,True,False
+AUTH0000784,PRV00203,MA,DME,2025-04,False,Approved,,73.2,168,Summit,FL,Behavioral Health,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000785,PRV00191,PPO,Specialty Rx,2026-03,False,Denied,Duplicate request,8.7,168,NorthStar,CA,Oncology,In Network,CVS Health Plan,Commercial,True,True
+AUTH0000786,PRV00084,MEDICAID,Specialty Rx,2025-06,False,Denied,Missing clinical documentation,8.5,168,Summit,TX,Oncology,In Network,StateCare,Medicaid,True,True
+AUTH0000787,PRV00176,PPO,Behavioral,2025-05,False,Approved,,18.8,168,CareFirst,OH,Cardiology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000788,PRV00228,MA,DME,2025-12,False,Approved,,51.3,168,CareFirst,NY,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000789,PRV00033,HMO,Specialty Rx,2025-12,True,Denied,Out-of-network provider,29.6,72,CareFirst,NY,Imaging,In Network,Aetna Health,Commercial,True,True
+AUTH0000790,PRV00186,PPO,Surgery,2026-04,True,Approved,,14.3,72,Summit,NY,Oncology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000791,PRV00146,MEDICAID,Behavioral,2026-03,True,Approved,,15.5,72,NorthStar,NY,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000792,PRV00114,MA,Surgery,2026-03,False,Approved,,35.7,168,Unity,CA,Imaging,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000793,PRV00196,MEDICAID,Imaging,2025-06,False,Approved,,20.4,168,Unity,FL,Behavioral Health,In Network,StateCare,Medicaid,True,False
+AUTH0000794,PRV00144,MEDICAID,Specialty Rx,2026-04,False,Approved,,33.1,168,Summit,TX,Behavioral Health,In Network,StateCare,Medicaid,True,False
+AUTH0000795,PRV00055,MA,Behavioral,2025-01,True,Approved,,154.1,72,NorthStar,CA,Cardiology,In Network,SilverCare,Medicare Advantage,False,False
+AUTH0000796,PRV00162,MA,DME,2026-02,False,Approved,,16.0,168,Summit,NY,Orthopedics,Pending,SilverCare,Medicare Advantage,True,False
+AUTH0000797,PRV00062,MEDICAID,DME,2025-09,False,Approved,,18.7,168,Unity,CA,Cardiology,In Network,StateCare,Medicaid,True,False
+AUTH0000798,PRV00087,HMO,Imaging,2025-12,True,Approved,,11.4,72,NorthStar,NY,Orthopedics,In Network,Aetna Health,Commercial,True,False
+AUTH0000799,PRV00107,MEDICAID,Specialty Rx,2025-07,False,Approved,,46.7,168,CareFirst,OH,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000800,PRV00121,MEDICAID,Surgery,2025-07,False,Approved,,8.0,168,NorthStar,NY,Orthopedics,In Network,StateCare,Medicaid,True,False
+AUTH0000801,PRV00192,HMO,Surgery,2026-03,False,Approved,,10.1,168,Summit,CA,Behavioral Health,In Network,Aetna Health,Commercial,True,False
+AUTH0000802,PRV00060,PPO,Imaging,2025-03,False,Approved,,41.8,168,Unity,TX,Cardiology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000803,PRV00023,MA,Behavioral,2025-01,False,Withdrawn,,45.5,168,Unity,NY,Cardiology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000804,PRV00162,HMO,Imaging,2025-02,False,Approved,,17.9,168,Summit,NY,Orthopedics,Pending,Aetna Health,Commercial,True,False
+AUTH0000805,PRV00168,MEDICAID,Specialty Rx,2025-05,False,Withdrawn,,43.7,168,CareFirst,FL,Orthopedics,In Network,StateCare,Medicaid,True,False
+AUTH0000806,PRV00033,HMO,Behavioral,2025-07,False,Approved,,19.0,168,CareFirst,NY,Imaging,In Network,Aetna Health,Commercial,True,False
+AUTH0000807,PRV00138,MEDICAID,Behavioral,2025-04,False,Approved,,14.9,168,NorthStar,FL,Cardiology,In Network,StateCare,Medicaid,True,False
+AUTH0000808,PRV00116,MA,Imaging,2025-04,False,Denied,Medical necessity,72.2,168,Unity,CA,Imaging,Out of Network,SilverCare,Medicare Advantage,True,True
+AUTH0000809,PRV00170,MA,DME,2025-03,False,Approved,,61.2,168,Unity,NY,Cardiology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000810,PRV00019,MA,Surgery,2025-05,True,Approved,,47.1,72,CareFirst,FL,Imaging,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000811,PRV00037,PPO,Imaging,2026-04,False,Approved,,21.1,168,CareFirst,CA,Behavioral Health,Out of Network,CVS Health Plan,Commercial,True,False
+AUTH0000812,PRV00024,PPO,Surgery,2025-07,False,Approved,,37.8,168,CareFirst,FL,Imaging,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000813,PRV00231,MA,Surgery,2025-12,False,Approved,,51.0,168,Summit,CA,Orthopedics,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000814,PRV00164,MA,Specialty Rx,2025-02,False,Denied,Benefit exclusion,36.0,168,Summit,TX,Imaging,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000815,PRV00037,MA,DME,2025-12,False,Denied,Duplicate request,2.1,168,CareFirst,CA,Behavioral Health,Out of Network,SilverCare,Medicare Advantage,True,True
+AUTH0000816,PRV00001,MEDICAID,Specialty Rx,2025-05,False,Approved,,4.5,168,Summit,NY,Orthopedics,In Network,StateCare,Medicaid,True,False
+AUTH0000817,PRV00197,HMO,Surgery,2025-08,False,Approved,,51.1,168,Summit,FL,Behavioral Health,In Network,Aetna Health,Commercial,True,False
+AUTH0000818,PRV00115,MEDICAID,Specialty Rx,2026-03,False,Pending,,54.9,168,CareFirst,TX,Cardiology,Out of Network,StateCare,Medicaid,True,False
+AUTH0000819,PRV00002,PPO,Behavioral,2026-01,False,Pending,,9.1,168,Summit,OH,Cardiology,Out of Network,CVS Health Plan,Commercial,True,False
+AUTH0000820,PRV00158,HMO,Specialty Rx,2025-03,True,Approved,,10.1,72,Summit,OH,Cardiology,In Network,Aetna Health,Commercial,True,False
+AUTH0000821,PRV00172,PPO,Specialty Rx,2025-09,True,Approved,,17.8,72,Unity,FL,Imaging,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000822,PRV00097,MA,Behavioral,2025-05,True,Approved,,19.2,72,NorthStar,TX,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000823,PRV00073,MEDICAID,DME,2025-08,False,Approved,,14.4,168,NorthStar,NY,Cardiology,Pending,StateCare,Medicaid,True,False
+AUTH0000824,PRV00036,HMO,Imaging,2026-04,False,Approved,,29.5,168,Summit,OH,Oncology,In Network,Aetna Health,Commercial,True,False
+AUTH0000825,PRV00090,PPO,Behavioral,2026-04,False,Approved,,28.9,168,NorthStar,TX,Behavioral Health,Pending,CVS Health Plan,Commercial,True,False
+AUTH0000826,PRV00184,HMO,Imaging,2026-03,False,Denied,Duplicate request,15.5,168,CareFirst,CA,Imaging,Out of Network,Aetna Health,Commercial,True,True
+AUTH0000827,PRV00211,PPO,Specialty Rx,2025-04,False,Approved,,45.7,168,Summit,CA,Oncology,Pending,CVS Health Plan,Commercial,True,False
+AUTH0000828,PRV00050,PPO,Surgery,2025-07,False,Approved,,30.7,168,Unity,CA,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000829,PRV00094,MA,Imaging,2026-02,False,Approved,,41.2,168,NorthStar,FL,Imaging,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000830,PRV00109,PPO,Imaging,2025-12,False,Pending,,78.4,168,CareFirst,OH,Orthopedics,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000831,PRV00128,MA,Surgery,2025-09,False,Approved,,26.1,168,Summit,NY,Oncology,Out of Network,SilverCare,Medicare Advantage,True,False
+AUTH0000832,PRV00094,MEDICAID,Imaging,2025-02,False,Approved,,21.2,168,NorthStar,FL,Imaging,In Network,StateCare,Medicaid,True,False
+AUTH0000833,PRV00147,PPO,Behavioral,2025-01,False,Approved,,31.7,168,Unity,FL,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000834,PRV00156,HMO,DME,2025-03,False,Approved,,48.8,168,CareFirst,OH,Oncology,In Network,Aetna Health,Commercial,True,False
+AUTH0000835,PRV00002,HMO,Specialty Rx,2025-02,False,Denied,Duplicate request,26.3,168,Summit,OH,Cardiology,Out of Network,Aetna Health,Commercial,True,True
+AUTH0000836,PRV00003,PPO,DME,2026-02,False,Approved,,32.2,168,NorthStar,OH,Behavioral Health,Out of Network,CVS Health Plan,Commercial,True,False
+AUTH0000837,PRV00165,MEDICAID,Behavioral,2025-03,False,Approved,,36.3,168,CareFirst,CA,Imaging,In Network,StateCare,Medicaid,True,False
+AUTH0000838,PRV00193,PPO,Surgery,2025-11,True,Approved,,47.4,72,NorthStar,CA,Behavioral Health,Out of Network,CVS Health Plan,Commercial,True,False
+AUTH0000839,PRV00227,HMO,DME,2025-07,False,Denied,Duplicate request,23.6,168,Summit,FL,Oncology,Out of Network,Aetna Health,Commercial,True,True
+AUTH0000840,PRV00127,HMO,Imaging,2025-03,False,Denied,Benefit exclusion,23.1,168,Summit,OH,Oncology,In Network,Aetna Health,Commercial,True,True
+AUTH0000841,PRV00096,MEDICAID,DME,2025-11,False,Approved,,33.2,168,Summit,FL,Imaging,Pending,StateCare,Medicaid,True,False
+AUTH0000842,PRV00045,MA,DME,2025-10,False,Denied,Out-of-network provider,113.5,168,NorthStar,TX,Oncology,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000843,PRV00202,PPO,Behavioral,2025-04,False,Pending,,92.9,168,CareFirst,NY,Oncology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000844,PRV00028,MEDICAID,DME,2026-02,False,Approved,,19.2,168,Summit,TX,Imaging,In Network,StateCare,Medicaid,True,False
+AUTH0000845,PRV00055,PPO,Behavioral,2025-05,False,Approved,,27.1,168,NorthStar,CA,Cardiology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000846,PRV00114,HMO,DME,2025-12,False,Approved,,39.8,168,Unity,CA,Imaging,In Network,Aetna Health,Commercial,True,False
+AUTH0000847,PRV00131,PPO,Imaging,2025-05,False,Approved,,32.1,168,Unity,NY,Imaging,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000848,PRV00136,HMO,Surgery,2025-08,True,Withdrawn,,44.7,72,NorthStar,CA,Behavioral Health,In Network,Aetna Health,Commercial,True,False
+AUTH0000849,PRV00058,HMO,Behavioral,2026-01,False,Approved,,103.8,168,NorthStar,NY,Cardiology,In Network,Aetna Health,Commercial,True,False
+AUTH0000850,PRV00058,HMO,Surgery,2025-01,False,Approved,,4.7,168,NorthStar,NY,Cardiology,In Network,Aetna Health,Commercial,True,False
+AUTH0000851,PRV00049,MA,DME,2025-09,False,Withdrawn,,7.1,168,CareFirst,OH,Orthopedics,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000852,PRV00073,MA,Specialty Rx,2026-01,True,Approved,,45.8,72,NorthStar,NY,Cardiology,Pending,SilverCare,Medicare Advantage,True,False
+AUTH0000853,PRV00152,MA,Behavioral,2025-05,False,Approved,,103.6,168,CareFirst,FL,Cardiology,Pending,SilverCare,Medicare Advantage,True,False
+AUTH0000854,PRV00051,PPO,Surgery,2025-10,False,Approved,,6.5,168,CareFirst,CA,Imaging,Out of Network,CVS Health Plan,Commercial,True,False
+AUTH0000855,PRV00006,HMO,Imaging,2025-11,False,Withdrawn,,8.9,168,Summit,NY,Imaging,Pending,Aetna Health,Commercial,True,False
+AUTH0000856,PRV00155,MEDICAID,Behavioral,2026-03,False,Approved,,66.1,168,Unity,TX,Oncology,Pending,StateCare,Medicaid,True,False
+AUTH0000857,PRV00237,HMO,Behavioral,2025-08,False,Denied,Duplicate request,7.6,168,Summit,CA,Imaging,In Network,Aetna Health,Commercial,True,True
+AUTH0000858,PRV00178,PPO,Surgery,2025-02,False,Approved,,153.7,168,NorthStar,CA,Imaging,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000859,PRV00168,MA,Specialty Rx,2026-03,False,Approved,,25.7,168,CareFirst,FL,Orthopedics,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000860,PRV00095,MEDICAID,Imaging,2025-08,False,Approved,,47.3,168,Summit,TX,Behavioral Health,In Network,StateCare,Medicaid,True,False
+AUTH0000861,PRV00064,MEDICAID,Imaging,2026-02,True,Approved,,23.7,72,Unity,TX,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000862,PRV00157,PPO,Specialty Rx,2025-09,False,Pending,,44.2,168,Summit,CA,Cardiology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000863,PRV00145,PPO,Behavioral,2026-02,False,Approved,,60.5,168,Unity,FL,Oncology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000864,PRV00181,MEDICAID,DME,2025-08,False,Approved,,9.0,168,Unity,CA,Imaging,Out of Network,StateCare,Medicaid,True,False
+AUTH0000865,PRV00013,MEDICAID,Imaging,2025-07,False,Denied,Out-of-network provider,93.0,168,Unity,NY,Oncology,In Network,StateCare,Medicaid,True,True
+AUTH0000866,PRV00057,MEDICAID,Specialty Rx,2025-10,False,Approved,,24.9,168,CareFirst,TX,Behavioral Health,In Network,StateCare,Medicaid,True,False
+AUTH0000867,PRV00159,MA,Surgery,2026-01,False,Approved,,84.0,168,CareFirst,CA,Cardiology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000868,PRV00218,PPO,Specialty Rx,2025-02,False,Approved,,33.3,168,Unity,CA,Orthopedics,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000869,PRV00202,HMO,DME,2025-08,False,Approved,,12.8,168,CareFirst,NY,Oncology,In Network,Aetna Health,Commercial,True,False
+AUTH0000870,PRV00179,PPO,DME,2025-12,False,Denied,Missing clinical documentation,87.6,168,Unity,OH,Behavioral Health,In Network,CVS Health Plan,Commercial,True,True
+AUTH0000871,PRV00193,HMO,Specialty Rx,2026-03,False,Approved,,27.1,168,NorthStar,CA,Behavioral Health,Out of Network,Aetna Health,Commercial,True,False
+AUTH0000872,PRV00224,MEDICAID,DME,2025-04,True,Approved,,54.8,72,NorthStar,OH,Cardiology,In Network,StateCare,Medicaid,True,False
+AUTH0000873,PRV00030,MEDICAID,Specialty Rx,2026-02,False,Pending,,8.4,168,NorthStar,FL,Behavioral Health,Out of Network,StateCare,Medicaid,True,False
+AUTH0000874,PRV00188,MEDICAID,DME,2025-11,False,Denied,Benefit exclusion,31.0,168,NorthStar,NY,Oncology,In Network,StateCare,Medicaid,True,True
+AUTH0000875,PRV00035,MEDICAID,Specialty Rx,2026-01,False,Approved,,47.4,168,CareFirst,OH,Behavioral Health,In Network,StateCare,Medicaid,True,False
+AUTH0000876,PRV00107,MA,Surgery,2025-07,False,Pending,,26.6,168,CareFirst,OH,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000877,PRV00157,MA,Surgery,2025-10,False,Approved,,19.8,168,Summit,CA,Cardiology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000878,PRV00082,HMO,Imaging,2026-01,False,Approved,,66.8,168,CareFirst,CA,Behavioral Health,Out of Network,Aetna Health,Commercial,True,False
+AUTH0000879,PRV00068,MA,DME,2025-01,False,Approved,,29.1,168,Summit,NY,Cardiology,Pending,SilverCare,Medicare Advantage,True,False
+AUTH0000880,PRV00056,MEDICAID,DME,2025-07,False,Denied,Duplicate request,25.9,168,CareFirst,NY,Behavioral Health,Out of Network,StateCare,Medicaid,True,True
+AUTH0000881,PRV00223,PPO,Imaging,2025-03,False,Approved,,25.8,168,CareFirst,CA,Orthopedics,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000882,PRV00007,MA,Surgery,2025-12,False,Denied,Medical necessity,32.5,168,CareFirst,CA,Oncology,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000883,PRV00137,HMO,Specialty Rx,2026-04,False,Approved,,27.3,168,NorthStar,NY,Oncology,In Network,Aetna Health,Commercial,True,False
+AUTH0000884,PRV00028,MA,Specialty Rx,2025-04,False,Withdrawn,,79.5,168,Summit,TX,Imaging,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000885,PRV00135,MA,Surgery,2026-02,False,Approved,,29.0,168,CareFirst,TX,Imaging,Out of Network,SilverCare,Medicare Advantage,True,False
+AUTH0000886,PRV00177,MA,DME,2025-04,False,Denied,Out-of-network provider,20.0,168,NorthStar,OH,Behavioral Health,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000887,PRV00182,PPO,Behavioral,2025-03,False,Approved,,46.7,168,Summit,CA,Behavioral Health,Out of Network,CVS Health Plan,Commercial,True,False
+AUTH0000888,PRV00046,MA,Surgery,2025-10,True,Approved,,19.4,72,Unity,TX,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000889,PRV00211,HMO,Behavioral,2025-12,False,Denied,Duplicate request,75.7,168,Summit,CA,Oncology,Pending,Aetna Health,Commercial,True,True
+AUTH0000890,PRV00079,MA,Surgery,2025-03,False,Approved,,14.7,168,CareFirst,NY,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000891,PRV00110,PPO,Behavioral,2025-11,False,Withdrawn,,10.1,168,Summit,FL,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000892,PRV00217,MA,Behavioral,2025-07,False,Denied,Benefit exclusion,35.2,168,NorthStar,FL,Cardiology,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000893,PRV00134,MA,Surgery,2025-08,True,Denied,Medical necessity,15.1,72,CareFirst,NY,Oncology,Out of Network,SilverCare,Medicare Advantage,True,True
+AUTH0000894,PRV00202,MA,Behavioral,2026-02,False,Denied,Medical necessity,12.7,168,CareFirst,NY,Oncology,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000895,PRV00018,HMO,Behavioral,2025-01,False,Approved,,88.7,168,Summit,CA,Imaging,In Network,Aetna Health,Commercial,True,False
+AUTH0000896,PRV00202,HMO,Behavioral,2025-12,False,Approved,,31.9,168,CareFirst,NY,Oncology,In Network,Aetna Health,Commercial,True,False
+AUTH0000897,PRV00221,MEDICAID,Specialty Rx,2025-04,True,Approved,,39.1,72,NorthStar,TX,Cardiology,In Network,StateCare,Medicaid,True,False
+AUTH0000898,PRV00032,MEDICAID,DME,2026-02,False,Approved,,8.4,168,NorthStar,NY,Cardiology,In Network,StateCare,Medicaid,True,False
+AUTH0000899,PRV00214,PPO,Behavioral,2026-04,False,Approved,,37.6,168,NorthStar,TX,Oncology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000900,PRV00133,HMO,Surgery,2025-06,False,Approved,,19.6,168,Summit,NY,Oncology,In Network,Aetna Health,Commercial,True,False
+AUTH0000901,PRV00013,PPO,Surgery,2026-01,False,Approved,,38.4,168,Unity,NY,Oncology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000902,PRV00174,MA,Specialty Rx,2026-02,False,Denied,Benefit exclusion,45.5,168,NorthStar,FL,Orthopedics,Out of Network,SilverCare,Medicare Advantage,True,True
+AUTH0000903,PRV00084,PPO,Surgery,2025-02,False,Approved,,35.9,168,Summit,TX,Oncology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000904,PRV00057,MA,DME,2025-10,False,Denied,Out-of-network provider,14.3,168,CareFirst,TX,Behavioral Health,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000905,PRV00214,HMO,Imaging,2025-06,True,Denied,Out-of-network provider,66.0,72,NorthStar,TX,Oncology,In Network,Aetna Health,Commercial,True,True
+AUTH0000906,PRV00068,HMO,DME,2025-06,False,Denied,Duplicate request,57.3,168,Summit,NY,Cardiology,Pending,Aetna Health,Commercial,True,True
+AUTH0000907,PRV00140,PPO,Specialty Rx,2025-06,False,Approved,,48.4,168,CareFirst,FL,Imaging,Pending,CVS Health Plan,Commercial,True,False
+AUTH0000908,PRV00073,MEDICAID,Surgery,2025-03,False,Denied,Missing clinical documentation,46.8,168,NorthStar,NY,Cardiology,Pending,StateCare,Medicaid,True,True
+AUTH0000909,PRV00076,PPO,DME,2025-12,False,Withdrawn,,48.0,168,CareFirst,TX,Behavioral Health,Out of Network,CVS Health Plan,Commercial,True,False
+AUTH0000910,PRV00133,PPO,Specialty Rx,2025-07,False,Approved,,44.8,168,Summit,NY,Oncology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000911,PRV00084,PPO,Surgery,2025-09,False,Approved,,22.3,168,Summit,TX,Oncology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000912,PRV00123,MEDICAID,Imaging,2025-12,False,Approved,,44.1,168,CareFirst,NY,Imaging,In Network,StateCare,Medicaid,True,False
+AUTH0000913,PRV00159,MA,Surgery,2026-01,False,Denied,Out-of-network provider,96.3,168,CareFirst,CA,Cardiology,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000914,PRV00125,PPO,Behavioral,2025-06,False,Withdrawn,,74.9,168,CareFirst,OH,Cardiology,Pending,CVS Health Plan,Commercial,True,False
+AUTH0000915,PRV00165,MA,DME,2026-02,True,Withdrawn,,36.3,72,CareFirst,CA,Imaging,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000916,PRV00196,MEDICAID,Imaging,2025-02,False,Approved,,24.1,168,Unity,FL,Behavioral Health,In Network,StateCare,Medicaid,True,False
+AUTH0000917,PRV00035,PPO,Behavioral,2026-03,False,Approved,,95.4,168,CareFirst,OH,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000918,PRV00027,HMO,Specialty Rx,2026-02,False,Pending,,16.6,168,Unity,OH,Behavioral Health,Pending,Aetna Health,Commercial,True,False
+AUTH0000919,PRV00107,MEDICAID,DME,2025-03,False,Approved,,37.7,168,CareFirst,OH,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000920,PRV00170,MEDICAID,Surgery,2025-03,False,Approved,,42.7,168,Unity,NY,Cardiology,In Network,StateCare,Medicaid,True,False
+AUTH0000921,PRV00200,MA,Specialty Rx,2026-04,False,Approved,,38.7,168,NorthStar,TX,Imaging,Pending,SilverCare,Medicare Advantage,True,False
+AUTH0000922,PRV00108,HMO,Behavioral,2025-01,True,Withdrawn,,41.7,72,Unity,TX,Cardiology,In Network,Aetna Health,Commercial,True,False
+AUTH0000923,PRV00200,MEDICAID,Surgery,2026-04,False,Approved,,14.1,168,NorthStar,TX,Imaging,Pending,StateCare,Medicaid,True,False
+AUTH0000924,PRV00045,HMO,DME,2025-06,False,Approved,,56.4,168,NorthStar,TX,Oncology,In Network,Aetna Health,Commercial,True,False
+AUTH0000925,PRV00167,MA,Specialty Rx,2025-05,False,Approved,,15.8,168,Summit,NY,Orthopedics,Pending,SilverCare,Medicare Advantage,True,False
+AUTH0000926,PRV00163,HMO,DME,2025-11,True,Denied,Out-of-network provider,47.8,72,NorthStar,NY,Behavioral Health,In Network,Aetna Health,Commercial,True,True
+AUTH0000927,PRV00194,PPO,DME,2025-08,False,Approved,,31.9,168,Unity,CA,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000928,PRV00001,HMO,Imaging,2025-07,False,Approved,,31.0,168,Summit,NY,Orthopedics,In Network,Aetna Health,Commercial,True,False
+AUTH0000929,PRV00164,MEDICAID,Imaging,2025-06,False,Approved,,9.4,168,Summit,TX,Imaging,In Network,StateCare,Medicaid,True,False
+AUTH0000930,PRV00126,HMO,Imaging,2025-01,False,Approved,,17.1,168,CareFirst,TX,Orthopedics,In Network,Aetna Health,Commercial,True,False
+AUTH0000931,PRV00200,MA,Surgery,2025-08,False,Approved,,48.3,168,NorthStar,TX,Imaging,Pending,SilverCare,Medicare Advantage,True,False
+AUTH0000932,PRV00200,MEDICAID,Specialty Rx,2026-01,False,Pending,,10.1,168,NorthStar,TX,Imaging,Pending,StateCare,Medicaid,True,False
+AUTH0000933,PRV00085,MEDICAID,Surgery,2025-06,False,Approved,,34.5,168,CareFirst,CA,Cardiology,In Network,StateCare,Medicaid,True,False
+AUTH0000934,PRV00135,MEDICAID,Behavioral,2025-01,True,Approved,,60.9,72,CareFirst,TX,Imaging,Out of Network,StateCare,Medicaid,True,False
+AUTH0000935,PRV00017,MA,Surgery,2025-11,False,Approved,,98.9,168,NorthStar,FL,Cardiology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000936,PRV00025,MA,Behavioral,2025-12,False,Denied,Out-of-network provider,92.8,168,NorthStar,NY,Cardiology,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000937,PRV00022,MEDICAID,DME,2025-01,True,Withdrawn,,19.9,72,NorthStar,OH,Cardiology,In Network,StateCare,Medicaid,True,False
+AUTH0000938,PRV00153,HMO,Specialty Rx,2025-11,False,Withdrawn,,3.7,168,Summit,OH,Imaging,In Network,Aetna Health,Commercial,True,False
+AUTH0000939,PRV00142,MA,Specialty Rx,2025-07,False,Denied,Medical necessity,29.4,168,NorthStar,OH,Behavioral Health,Pending,SilverCare,Medicare Advantage,True,True
+AUTH0000940,PRV00220,PPO,Imaging,2025-05,False,Approved,,59.5,168,Summit,NY,Orthopedics,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000941,PRV00003,MA,DME,2025-09,True,Approved,,66.2,72,NorthStar,OH,Behavioral Health,Out of Network,SilverCare,Medicare Advantage,True,False
+AUTH0000942,PRV00201,MEDICAID,DME,2025-01,False,Approved,,15.9,168,Unity,FL,Behavioral Health,In Network,StateCare,Medicaid,True,False
+AUTH0000943,PRV00201,PPO,Specialty Rx,2025-09,False,Approved,,54.3,168,Unity,FL,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000944,PRV00037,MEDICAID,Specialty Rx,2025-07,False,Approved,,43.7,168,CareFirst,CA,Behavioral Health,Out of Network,StateCare,Medicaid,True,False
+AUTH0000945,PRV00045,MEDICAID,Behavioral,2025-04,False,Approved,,27.7,168,NorthStar,TX,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000946,PRV00197,PPO,Behavioral,2025-12,False,Approved,,11.6,168,Summit,FL,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000947,PRV00196,MEDICAID,DME,2026-03,False,Approved,,66.4,168,Unity,FL,Behavioral Health,In Network,StateCare,Medicaid,True,False
+AUTH0000948,PRV00196,MEDICAID,Surgery,2025-10,False,Approved,,58.9,168,Unity,FL,Behavioral Health,In Network,StateCare,Medicaid,True,False
+AUTH0000949,PRV00085,PPO,Behavioral,2025-01,True,Approved,,32.6,72,CareFirst,CA,Cardiology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000950,PRV00193,MEDICAID,Surgery,2025-07,False,Withdrawn,,58.2,168,NorthStar,CA,Behavioral Health,Out of Network,StateCare,Medicaid,True,False
+AUTH0000951,PRV00025,HMO,Specialty Rx,2026-02,False,Denied,Medical necessity,17.4,168,NorthStar,NY,Cardiology,In Network,Aetna Health,Commercial,True,True
+AUTH0000952,PRV00239,MEDICAID,Behavioral,2025-09,False,Withdrawn,,93.2,168,NorthStar,FL,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000953,PRV00088,HMO,Imaging,2025-01,False,Approved,,66.4,168,CareFirst,CA,Cardiology,In Network,Aetna Health,Commercial,True,False
+AUTH0000954,PRV00041,HMO,DME,2025-09,True,Approved,,43.6,72,NorthStar,NY,Behavioral Health,In Network,Aetna Health,Commercial,True,False
+AUTH0000955,PRV00002,HMO,DME,2026-04,False,Approved,,32.8,168,Summit,OH,Cardiology,Out of Network,Aetna Health,Commercial,True,False
+AUTH0000956,PRV00179,PPO,Specialty Rx,2025-05,False,Approved,,25.4,168,Unity,OH,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000957,PRV00048,PPO,Specialty Rx,2026-04,False,Approved,,48.6,168,CareFirst,CA,Imaging,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000958,PRV00001,HMO,Imaging,2025-06,False,Approved,,45.5,168,Summit,NY,Orthopedics,In Network,Aetna Health,Commercial,True,False
+AUTH0000959,PRV00035,HMO,Specialty Rx,2025-10,True,Approved,,16.1,72,CareFirst,OH,Behavioral Health,In Network,Aetna Health,Commercial,True,False
+AUTH0000960,PRV00105,HMO,Imaging,2025-05,False,Approved,,21.5,168,CareFirst,FL,Behavioral Health,In Network,Aetna Health,Commercial,True,False
+AUTH0000961,PRV00234,PPO,Behavioral,2026-03,False,Denied,Missing clinical documentation,33.8,168,Unity,NY,Imaging,In Network,CVS Health Plan,Commercial,True,True
+AUTH0000962,PRV00141,MEDICAID,Surgery,2025-06,True,Approved,,47.9,72,NorthStar,TX,Cardiology,In Network,StateCare,Medicaid,True,False
+AUTH0000963,PRV00103,MA,Imaging,2025-02,True,Approved,,13.9,72,CareFirst,CA,Imaging,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000964,PRV00130,MA,Imaging,2026-01,False,Denied,Medical necessity,23.7,168,CareFirst,OH,Imaging,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000965,PRV00131,HMO,Surgery,2026-01,False,Approved,,87.4,168,Unity,NY,Imaging,In Network,Aetna Health,Commercial,True,False
+AUTH0000966,PRV00039,MA,DME,2025-12,False,Approved,,43.5,168,Summit,NY,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000967,PRV00013,MA,Imaging,2025-08,False,Pending,,34.0,168,Unity,NY,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000968,PRV00037,MEDICAID,Imaging,2025-09,True,Withdrawn,,4.2,72,CareFirst,CA,Behavioral Health,Out of Network,StateCare,Medicaid,True,False
+AUTH0000969,PRV00014,MEDICAID,Surgery,2025-06,False,Pending,,62.0,168,NorthStar,CA,Imaging,Pending,StateCare,Medicaid,True,False
+AUTH0000970,PRV00175,MA,Surgery,2026-04,False,Approved,,13.5,168,NorthStar,CA,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000971,PRV00144,HMO,Imaging,2025-08,False,Denied,Duplicate request,68.8,168,Summit,TX,Behavioral Health,In Network,Aetna Health,Commercial,True,True
+AUTH0000972,PRV00177,PPO,Surgery,2025-09,False,Pending,,94.1,168,NorthStar,OH,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000973,PRV00081,HMO,Behavioral,2025-05,False,Approved,,35.3,168,NorthStar,FL,Orthopedics,In Network,Aetna Health,Commercial,True,False
+AUTH0000974,PRV00122,MEDICAID,Surgery,2025-04,False,Approved,,27.4,168,Unity,TX,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000975,PRV00071,MA,DME,2025-11,False,Approved,,9.1,168,Unity,TX,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000976,PRV00149,MA,Imaging,2025-01,False,Approved,,42.8,168,Unity,NY,Behavioral Health,Out of Network,SilverCare,Medicare Advantage,True,False
+AUTH0000977,PRV00039,HMO,Surgery,2025-11,False,Denied,Out-of-network provider,126.2,168,Summit,NY,Oncology,In Network,Aetna Health,Commercial,True,True
+AUTH0000978,PRV00016,MA,DME,2025-03,False,Approved,,42.8,168,Unity,CA,Behavioral Health,Pending,SilverCare,Medicare Advantage,True,False
+AUTH0000979,PRV00181,MA,DME,2025-03,False,Approved,,38.5,168,Unity,CA,Imaging,Out of Network,SilverCare,Medicare Advantage,True,False
+AUTH0000980,PRV00050,MEDICAID,Behavioral,2026-03,False,Approved,,47.2,168,Unity,CA,Behavioral Health,In Network,StateCare,Medicaid,True,False
+AUTH0000981,PRV00226,MA,Behavioral,2025-10,False,Denied,Benefit exclusion,64.9,168,Unity,FL,Orthopedics,In Network,SilverCare,Medicare Advantage,True,True
+AUTH0000982,PRV00068,PPO,Imaging,2025-02,True,Denied,Benefit exclusion,19.7,72,Summit,NY,Cardiology,Pending,CVS Health Plan,Commercial,True,True
+AUTH0000983,PRV00088,HMO,Imaging,2026-01,False,Pending,,23.6,168,CareFirst,CA,Cardiology,In Network,Aetna Health,Commercial,True,False
+AUTH0000984,PRV00184,MEDICAID,Behavioral,2025-11,False,Approved,,33.8,168,CareFirst,CA,Imaging,Out of Network,StateCare,Medicaid,True,False
+AUTH0000985,PRV00090,MA,Surgery,2025-10,False,Approved,,12.3,168,NorthStar,TX,Behavioral Health,Pending,SilverCare,Medicare Advantage,True,False
+AUTH0000986,PRV00049,HMO,Surgery,2025-10,False,Approved,,50.7,168,CareFirst,OH,Orthopedics,In Network,Aetna Health,Commercial,True,False
+AUTH0000987,PRV00070,MA,Imaging,2025-01,False,Approved,,56.0,168,CareFirst,TX,Oncology,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000988,PRV00186,PPO,Surgery,2026-02,False,Pending,,19.3,168,Summit,NY,Oncology,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000989,PRV00041,MA,Imaging,2025-08,False,Approved,,57.4,168,NorthStar,NY,Behavioral Health,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000990,PRV00110,PPO,Surgery,2026-02,False,Approved,,27.5,168,Summit,FL,Behavioral Health,In Network,CVS Health Plan,Commercial,True,False
+AUTH0000991,PRV00075,MEDICAID,DME,2025-12,False,Approved,,22.4,168,CareFirst,FL,Cardiology,In Network,StateCare,Medicaid,True,False
+AUTH0000992,PRV00095,MA,Behavioral,2025-02,False,Withdrawn,,117.7,168,Summit,TX,Behavioral Health,In Network,SilverCare,Medicare Advantage,True,False
+AUTH0000993,PRV00197,HMO,Imaging,2025-03,False,Approved,,66.9,168,Summit,FL,Behavioral Health,In Network,Aetna Health,Commercial,True,False
+AUTH0000994,PRV00152,MA,Specialty Rx,2025-11,False,Denied,Duplicate request,18.4,168,CareFirst,FL,Cardiology,Pending,SilverCare,Medicare Advantage,True,True
+AUTH0000995,PRV00020,MEDICAID,Imaging,2025-08,False,Approved,,16.8,168,Summit,TX,Oncology,In Network,StateCare,Medicaid,True,False
+AUTH0000996,PRV00167,PPO,DME,2025-09,True,Denied,Missing clinical documentation,33.5,72,Summit,NY,Orthopedics,Pending,CVS Health Plan,Commercial,True,True
+AUTH0000997,PRV00196,MA,Behavioral,2026-04,True,Denied,Out-of-network provider,96.0,72,Unity,FL,Behavioral Health,In Network,SilverCare,Medicare Advantage,False,True
+AUTH0000998,PRV00156,HMO,Specialty Rx,2025-04,False,Approved,,16.3,168,CareFirst,OH,Oncology,In Network,Aetna Health,Commercial,True,False
+AUTH0000999,PRV00013,HMO,Specialty Rx,2025-08,False,Denied,Duplicate request,97.8,168,Unity,NY,Oncology,In Network,Aetna Health,Commercial,True,True

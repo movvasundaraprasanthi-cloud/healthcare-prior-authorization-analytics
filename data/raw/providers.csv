@@ -1,0 +1,241 @@
+provider_id,provider_group,state,specialty,network_status
+PRV00000,Unity,OH,Orthopedics,In Network
+PRV00001,Summit,NY,Orthopedics,In Network
+PRV00002,Summit,OH,Cardiology,Out of Network
+PRV00003,NorthStar,OH,Behavioral Health,Out of Network
+PRV00004,CareFirst,NY,Behavioral Health,Pending
+PRV00005,CareFirst,CA,Behavioral Health,In Network
+PRV00006,Summit,NY,Imaging,Pending
+PRV00007,CareFirst,CA,Oncology,In Network
+PRV00008,NorthStar,OH,Oncology,Pending
+PRV00009,CareFirst,CA,Cardiology,In Network
+PRV00010,Unity,TX,Imaging,In Network
+PRV00011,Unity,TX,Cardiology,In Network
+PRV00012,NorthStar,FL,Cardiology,Out of Network
+PRV00013,Unity,NY,Oncology,In Network
+PRV00014,NorthStar,CA,Imaging,Pending
+PRV00015,Summit,OH,Cardiology,In Network
+PRV00016,Unity,CA,Behavioral Health,Pending
+PRV00017,NorthStar,FL,Cardiology,In Network
+PRV00018,Summit,CA,Imaging,In Network
+PRV00019,CareFirst,FL,Imaging,In Network
+PRV00020,Summit,TX,Oncology,In Network
+PRV00021,Unity,OH,Behavioral Health,In Network
+PRV00022,NorthStar,OH,Cardiology,In Network
+PRV00023,Unity,NY,Cardiology,In Network
+PRV00024,CareFirst,FL,Imaging,In Network
+PRV00025,NorthStar,NY,Cardiology,In Network
+PRV00026,NorthStar,FL,Cardiology,In Network
+PRV00027,Unity,OH,Behavioral Health,Pending
+PRV00028,Summit,TX,Imaging,In Network
+PRV00029,NorthStar,CA,Orthopedics,In Network
+PRV00030,NorthStar,FL,Behavioral Health,Out of Network
+PRV00031,Unity,NY,Orthopedics,In Network
+PRV00032,NorthStar,NY,Cardiology,In Network
+PRV00033,CareFirst,NY,Imaging,In Network
+PRV00034,CareFirst,OH,Cardiology,In Network
+PRV00035,CareFirst,OH,Behavioral Health,In Network
+PRV00036,Summit,OH,Oncology,In Network
+PRV00037,CareFirst,CA,Behavioral Health,Out of Network
+PRV00038,Summit,NY,Oncology,In Network
+PRV00039,Summit,NY,Oncology,In Network
+PRV00040,Unity,NY,Cardiology,In Network
+PRV00041,NorthStar,NY,Behavioral Health,In Network
+PRV00042,Summit,FL,Behavioral Health,In Network
+PRV00043,CareFirst,FL,Oncology,In Network
+PRV00044,CareFirst,TX,Imaging,In Network
+PRV00045,NorthStar,TX,Oncology,In Network
+PRV00046,Unity,TX,Oncology,In Network
+PRV00047,Summit,CA,Orthopedics,In Network
+PRV00048,CareFirst,CA,Imaging,In Network
+PRV00049,CareFirst,OH,Orthopedics,In Network
+PRV00050,Unity,CA,Behavioral Health,In Network
+PRV00051,CareFirst,CA,Imaging,Out of Network
+PRV00052,Summit,TX,Orthopedics,Pending
+PRV00053,Summit,TX,Oncology,In Network
+PRV00054,CareFirst,NY,Imaging,In Network
+PRV00055,NorthStar,CA,Cardiology,In Network
+PRV00056,CareFirst,NY,Behavioral Health,Out of Network
+PRV00057,CareFirst,TX,Behavioral Health,In Network
+PRV00058,NorthStar,NY,Cardiology,In Network
+PRV00059,CareFirst,CA,Oncology,In Network
+PRV00060,Unity,TX,Cardiology,In Network
+PRV00061,Summit,OH,Cardiology,In Network
+PRV00062,Unity,CA,Cardiology,In Network
+PRV00063,Unity,CA,Behavioral Health,Out of Network
+PRV00064,Unity,TX,Oncology,In Network
+PRV00065,Unity,FL,Behavioral Health,In Network
+PRV00066,NorthStar,CA,Orthopedics,In Network
+PRV00067,NorthStar,CA,Orthopedics,In Network
+PRV00068,Summit,NY,Cardiology,Pending
+PRV00069,CareFirst,NY,Oncology,Pending
+PRV00070,CareFirst,TX,Oncology,In Network
+PRV00071,Unity,TX,Oncology,In Network
+PRV00072,Unity,CA,Cardiology,In Network
+PRV00073,NorthStar,NY,Cardiology,Pending
+PRV00074,NorthStar,CA,Orthopedics,In Network
+PRV00075,CareFirst,FL,Cardiology,In Network
+PRV00076,CareFirst,TX,Behavioral Health,Out of Network
+PRV00077,Unity,TX,Imaging,In Network
+PRV00078,Summit,NY,Behavioral Health,In Network
+PRV00079,CareFirst,NY,Oncology,In Network
+PRV00080,CareFirst,OH,Oncology,In Network
+PRV00081,NorthStar,FL,Orthopedics,In Network
+PRV00082,CareFirst,CA,Behavioral Health,Out of Network
+PRV00083,CareFirst,FL,Cardiology,In Network
+PRV00084,Summit,TX,Oncology,In Network
+PRV00085,CareFirst,CA,Cardiology,In Network
+PRV00086,Summit,FL,Orthopedics,Out of Network
+PRV00087,NorthStar,NY,Orthopedics,In Network
+PRV00088,CareFirst,CA,Cardiology,In Network
+PRV00089,Summit,CA,Behavioral Health,In Network
+PRV00090,NorthStar,TX,Behavioral Health,Pending
+PRV00091,CareFirst,TX,Behavioral Health,In Network
+PRV00092,CareFirst,FL,Behavioral Health,In Network
+PRV00093,NorthStar,OH,Orthopedics,In Network
+PRV00094,NorthStar,FL,Imaging,In Network
+PRV00095,Summit,TX,Behavioral Health,In Network
+PRV00096,Summit,FL,Imaging,Pending
+PRV00097,NorthStar,TX,Oncology,In Network
+PRV00098,Unity,NY,Orthopedics,In Network
+PRV00099,NorthStar,FL,Orthopedics,In Network
+PRV00100,CareFirst,CA,Imaging,Out of Network
+PRV00101,NorthStar,CA,Oncology,In Network
+PRV00102,Summit,TX,Oncology,Pending
+PRV00103,CareFirst,CA,Imaging,In Network
+PRV00104,CareFirst,FL,Imaging,In Network
+PRV00105,CareFirst,FL,Behavioral Health,In Network
+PRV00106,NorthStar,NY,Imaging,In Network
+PRV00107,CareFirst,OH,Oncology,In Network
+PRV00108,Unity,TX,Cardiology,In Network
+PRV00109,CareFirst,OH,Orthopedics,In Network
+PRV00110,Summit,FL,Behavioral Health,In Network
+PRV00111,NorthStar,TX,Oncology,In Network
+PRV00112,Unity,OH,Cardiology,In Network
+PRV00113,NorthStar,OH,Cardiology,Pending
+PRV00114,Unity,CA,Imaging,In Network
+PRV00115,CareFirst,TX,Cardiology,Out of Network
+PRV00116,Unity,CA,Imaging,Out of Network
+PRV00117,Summit,OH,Oncology,Pending
+PRV00118,Summit,OH,Oncology,In Network
+PRV00119,Unity,CA,Orthopedics,Out of Network
+PRV00120,Unity,FL,Behavioral Health,In Network
+PRV00121,NorthStar,NY,Orthopedics,In Network
+PRV00122,Unity,TX,Oncology,In Network
+PRV00123,CareFirst,NY,Imaging,In Network
+PRV00124,NorthStar,CA,Behavioral Health,In Network
+PRV00125,CareFirst,OH,Cardiology,Pending
+PRV00126,CareFirst,TX,Orthopedics,In Network
+PRV00127,Summit,OH,Oncology,In Network
+PRV00128,Summit,NY,Oncology,Out of Network
+PRV00129,Unity,CA,Cardiology,In Network
+PRV00130,CareFirst,OH,Imaging,In Network
+PRV00131,Unity,NY,Imaging,In Network
+PRV00132,CareFirst,FL,Cardiology,Out of Network
+PRV00133,Summit,NY,Oncology,In Network
+PRV00134,CareFirst,NY,Oncology,Out of Network
+PRV00135,CareFirst,TX,Imaging,Out of Network
+PRV00136,NorthStar,CA,Behavioral Health,In Network
+PRV00137,NorthStar,NY,Oncology,In Network
+PRV00138,NorthStar,FL,Cardiology,In Network
+PRV00139,CareFirst,CA,Cardiology,In Network
+PRV00140,CareFirst,FL,Imaging,Pending
+PRV00141,NorthStar,TX,Cardiology,In Network
+PRV00142,NorthStar,OH,Behavioral Health,Pending
+PRV00143,CareFirst,FL,Behavioral Health,In Network
+PRV00144,Summit,TX,Behavioral Health,In Network
+PRV00145,Unity,FL,Oncology,In Network
+PRV00146,NorthStar,NY,Oncology,In Network
+PRV00147,Unity,FL,Behavioral Health,In Network
+PRV00148,Unity,FL,Orthopedics,In Network
+PRV00149,Unity,NY,Behavioral Health,Out of Network
+PRV00150,Unity,TX,Cardiology,In Network
+PRV00151,NorthStar,FL,Cardiology,In Network
+PRV00152,CareFirst,FL,Cardiology,Pending
+PRV00153,Summit,OH,Imaging,In Network
+PRV00154,Summit,FL,Orthopedics,In Network
+PRV00155,Unity,TX,Oncology,Pending
+PRV00156,CareFirst,OH,Oncology,In Network
+PRV00157,Summit,CA,Cardiology,In Network
+PRV00158,Summit,OH,Cardiology,In Network
+PRV00159,CareFirst,CA,Cardiology,In Network
+PRV00160,Unity,OH,Imaging,In Network
+PRV00161,CareFirst,NY,Behavioral Health,Pending
+PRV00162,Summit,NY,Orthopedics,Pending
+PRV00163,NorthStar,NY,Behavioral Health,In Network
+PRV00164,Summit,TX,Imaging,In Network
+PRV00165,CareFirst,CA,Imaging,In Network
+PRV00166,Summit,OH,Behavioral Health,Pending
+PRV00167,Summit,NY,Orthopedics,Pending
+PRV00168,CareFirst,FL,Orthopedics,In Network
+PRV00169,Summit,NY,Oncology,Pending
+PRV00170,Unity,NY,Cardiology,In Network
+PRV00171,NorthStar,NY,Orthopedics,Pending
+PRV00172,Unity,FL,Imaging,In Network
+PRV00173,CareFirst,TX,Imaging,Pending
+PRV00174,NorthStar,FL,Orthopedics,Out of Network
+PRV00175,NorthStar,CA,Oncology,In Network
+PRV00176,CareFirst,OH,Cardiology,In Network
+PRV00177,NorthStar,OH,Behavioral Health,In Network
+PRV00178,NorthStar,CA,Imaging,In Network
+PRV00179,Unity,OH,Behavioral Health,In Network
+PRV00180,CareFirst,CA,Oncology,In Network
+PRV00181,Unity,CA,Imaging,Out of Network
+PRV00182,Summit,CA,Behavioral Health,Out of Network
+PRV00183,Summit,FL,Behavioral Health,In Network
+PRV00184,CareFirst,CA,Imaging,Out of Network
+PRV00185,Unity,CA,Imaging,In Network
+PRV00186,Summit,NY,Oncology,In Network
+PRV00187,Unity,FL,Orthopedics,In Network
+PRV00188,NorthStar,NY,Oncology,In Network
+PRV00189,NorthStar,TX,Orthopedics,Out of Network
+PRV00190,Summit,TX,Behavioral Health,Pending
+PRV00191,NorthStar,CA,Oncology,In Network
+PRV00192,Summit,CA,Behavioral Health,In Network
+PRV00193,NorthStar,CA,Behavioral Health,Out of Network
+PRV00194,Unity,CA,Behavioral Health,In Network
+PRV00195,Unity,OH,Oncology,Out of Network
+PRV00196,Unity,FL,Behavioral Health,In Network
+PRV00197,Summit,FL,Behavioral Health,In Network
+PRV00198,Unity,NY,Behavioral Health,In Network
+PRV00199,NorthStar,TX,Behavioral Health,In Network
+PRV00200,NorthStar,TX,Imaging,Pending
+PRV00201,Unity,FL,Behavioral Health,In Network
+PRV00202,CareFirst,NY,Oncology,In Network
+PRV00203,Summit,FL,Behavioral Health,In Network
+PRV00204,Unity,TX,Behavioral Health,In Network
+PRV00205,NorthStar,NY,Cardiology,In Network
+PRV00206,Summit,OH,Cardiology,Pending
+PRV00207,CareFirst,FL,Orthopedics,In Network
+PRV00208,Summit,OH,Imaging,In Network
+PRV00209,Unity,FL,Orthopedics,Pending
+PRV00210,CareFirst,FL,Orthopedics,In Network
+PRV00211,Summit,CA,Oncology,Pending
+PRV00212,CareFirst,FL,Orthopedics,In Network
+PRV00213,NorthStar,FL,Oncology,In Network
+PRV00214,NorthStar,TX,Oncology,In Network
+PRV00215,Unity,OH,Imaging,In Network
+PRV00216,CareFirst,TX,Oncology,In Network
+PRV00217,NorthStar,FL,Cardiology,In Network
+PRV00218,Unity,CA,Orthopedics,In Network
+PRV00219,CareFirst,OH,Orthopedics,In Network
+PRV00220,Summit,NY,Orthopedics,In Network
+PRV00221,NorthStar,TX,Cardiology,In Network
+PRV00222,NorthStar,TX,Orthopedics,In Network
+PRV00223,CareFirst,CA,Orthopedics,In Network
+PRV00224,NorthStar,OH,Cardiology,In Network
+PRV00225,NorthStar,OH,Cardiology,In Network
+PRV00226,Unity,FL,Orthopedics,In Network
+PRV00227,Summit,FL,Oncology,Out of Network
+PRV00228,CareFirst,NY,Oncology,In Network
+PRV00229,CareFirst,FL,Cardiology,In Network
+PRV00230,CareFirst,FL,Imaging,In Network
+PRV00231,Summit,CA,Orthopedics,In Network
+PRV00232,CareFirst,FL,Orthopedics,Pending
+PRV00233,Summit,CA,Imaging,In Network
+PRV00234,Unity,NY,Imaging,In Network
+PRV00235,NorthStar,NY,Oncology,In Network
+PRV00236,CareFirst,NY,Imaging,Out of Network
+PRV00237,Summit,CA,Imaging,In Network
+PRV00238,Unity,CA,Imaging,Pending
+PRV00239,NorthStar,FL,Oncology,In Network

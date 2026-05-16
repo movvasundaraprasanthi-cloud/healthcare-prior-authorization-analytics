@@ -1,0 +1,5 @@
+product_id,payer,line_of_business
+HMO,Aetna Health,Commercial
+PPO,CVS Health Plan,Commercial
+MA,SilverCare,Medicare Advantage
+MEDICAID,StateCare,Medicaid
