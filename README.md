@@ -1,6 +1,6 @@
 # Healthcare Prior Authorization Analytics
 
-    **6-second recruiter summary:** Prior authorization analytics project measuring approval/denial trends, turnaround time, SLA compliance, provider segmentation, and denial drivers for a health plan operations team.
+   ** Prior authorization analytics project measuring approval/denial trends, turnaround time, SLA compliance, provider segmentation, and denial drivers for a health plan operations team.
 
     ## Business Problem
     Organizations need reliable analytics that connect operational activity, data quality, exceptions, and stakeholder-ready KPIs. This project simulates CVS / health plan style Prior Authorization analytics using realistic synthetic data and production-style analytics assets.
